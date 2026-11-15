@@ -443025,6 +443025,3033 @@
       "Psychic"
     ]
   },
+  "me06-001": {
+    "id": "me06-001",
+    "face": {
+      "front": {
+        "name": "Heracross DLR 1",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/001/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Heracross DLR 1",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 3,
+    "hp": 130,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-002": {
+    "id": "me06-002",
+    "face": {
+      "front": {
+        "name": "Surskit DLR 2",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/002/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Surskit DLR 2",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-003": {
+    "id": "me06-003",
+    "face": {
+      "front": {
+        "name": "Masquerain DLR 3",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/003/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Masquerain DLR 3",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-004": {
+    "id": "me06-004",
+    "face": {
+      "front": {
+        "name": "Cacnea DLR 4",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/004/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Cacnea DLR 4",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-005": {
+    "id": "me06-005",
+    "face": {
+      "front": {
+        "name": "Cacturne DLR 5",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/005/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Cacturne DLR 5",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 2,
+    "hp": 130,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-006": {
+    "id": "me06-006",
+    "face": {
+      "front": {
+        "name": "Combee DLR 6",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/006/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Combee DLR 6",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 50,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-007": {
+    "id": "me06-007",
+    "face": {
+      "front": {
+        "name": "Vespiquen DLR 7",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/007/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Vespiquen DLR 7",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-008": {
+    "id": "me06-008",
+    "face": {
+      "front": {
+        "name": "Shaymin DLR 8",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/008/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Shaymin DLR 8",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 80,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-009": {
+    "id": "me06-009",
+    "face": {
+      "front": {
+        "name": "Virizion DLR 9",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/009/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Virizion DLR 9",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-010": {
+    "id": "me06-010",
+    "face": {
+      "front": {
+        "name": "Wimpod DLR 10",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/010/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wimpod DLR 10",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 3,
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-011": {
+    "id": "me06-011",
+    "face": {
+      "front": {
+        "name": "Mega Golisopod ex DLR 11",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/011/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Golisopod ex DLR 11",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 3,
+    "hp": 340,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-012": {
+    "id": "me06-012",
+    "face": {
+      "front": {
+        "name": "Sprigatito DLR 12",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/012/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sprigatito DLR 12",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-013": {
+    "id": "me06-013",
+    "face": {
+      "front": {
+        "name": "Floragato DLR 13",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/013/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Floragato DLR 13",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 90,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-014": {
+    "id": "me06-014",
+    "face": {
+      "front": {
+        "name": "Meowscarada ex DLR 14",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/014/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Meowscarada ex DLR 14",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 2,
+    "hp": 320,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-015": {
+    "id": "me06-015",
+    "face": {
+      "front": {
+        "name": "Smoliv DLR 15",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/015/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Smoliv DLR 15",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-016": {
+    "id": "me06-016",
+    "face": {
+      "front": {
+        "name": "Dolliv DLR 16",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/016/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Dolliv DLR 16",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 90,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-017": {
+    "id": "me06-017",
+    "face": {
+      "front": {
+        "name": "Arboliva DLR 17",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/017/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Arboliva DLR 17",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 150,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-018": {
+    "id": "me06-018",
+    "face": {
+      "front": {
+        "name": "Growlithe DLR 18",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/018/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Growlithe DLR 18",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 80,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-019": {
+    "id": "me06-019",
+    "face": {
+      "front": {
+        "name": "Arcanine DLR 19",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/019/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Arcanine DLR 19",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 4,
+    "hp": 150,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-020": {
+    "id": "me06-020",
+    "face": {
+      "front": {
+        "name": "Magmar DLR 20",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/020/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Magmar DLR 20",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 90,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-021": {
+    "id": "me06-021",
+    "face": {
+      "front": {
+        "name": "Magmortar DLR 21",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/021/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Magmortar DLR 21",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 3,
+    "hp": 140,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-022": {
+    "id": "me06-022",
+    "face": {
+      "front": {
+        "name": "Torkoal DLR 22",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/022/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Torkoal DLR 22",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 3,
+    "hp": 130,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-023": {
+    "id": "me06-023",
+    "face": {
+      "front": {
+        "name": "Heat Rotom ex DLR 23",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/023/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Heat Rotom ex DLR 23",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 1,
+    "hp": 190,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-024": {
+    "id": "me06-024",
+    "face": {
+      "front": {
+        "name": "Heatmor DLR 24",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/024/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Heatmor DLR 24",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-025": {
+    "id": "me06-025",
+    "face": {
+      "front": {
+        "name": "Mantine DLR 25",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/025/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mantine DLR 25",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-026": {
+    "id": "me06-026",
+    "face": {
+      "front": {
+        "name": "Kyogre DLR 26",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/026/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kyogre DLR 26",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 3,
+    "hp": 150,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-027": {
+    "id": "me06-027",
+    "face": {
+      "front": {
+        "name": "Frillish DLR 27",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/027/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Frillish DLR 27",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 80,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-028": {
+    "id": "me06-028",
+    "face": {
+      "front": {
+        "name": "Jellicent DLR 28",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/028/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Jellicent DLR 28",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 120,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-029": {
+    "id": "me06-029",
+    "face": {
+      "front": {
+        "name": "Wishiwashi ex DLR 29",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/029/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wishiwashi ex DLR 29",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 3,
+    "hp": 260,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-030": {
+    "id": "me06-030",
+    "face": {
+      "front": {
+        "name": "Electabuzz DLR 30",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/030/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Electabuzz DLR 30",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 90,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-031": {
+    "id": "me06-031",
+    "face": {
+      "front": {
+        "name": "Electivire DLR 31",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/031/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Electivire DLR 31",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 3,
+    "hp": 140,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-032": {
+    "id": "me06-032",
+    "face": {
+      "front": {
+        "name": "Jolteon DLR 32",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/032/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Jolteon DLR 32",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 0,
+    "hp": 110,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-033": {
+    "id": "me06-033",
+    "face": {
+      "front": {
+        "name": "Raikou ex DLR 33",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/033/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Raikou ex DLR 33",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 0,
+    "hp": 200,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-034": {
+    "id": "me06-034",
+    "face": {
+      "front": {
+        "name": "Rotom DLR 34",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/034/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Rotom DLR 34",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-035": {
+    "id": "me06-035",
+    "face": {
+      "front": {
+        "name": "Thundurus DLR 35",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/035/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Thundurus DLR 35",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-036": {
+    "id": "me06-036",
+    "face": {
+      "front": {
+        "name": "Pincurchin DLR 36",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/036/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pincurchin DLR 36",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-037": {
+    "id": "me06-037",
+    "face": {
+      "front": {
+        "name": "Pawmi DLR 37",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/037/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pawmi DLR 37",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-038": {
+    "id": "me06-038",
+    "face": {
+      "front": {
+        "name": "Pawmo DLR 38",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/038/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pawmo DLR 38",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 90,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-039": {
+    "id": "me06-039",
+    "face": {
+      "front": {
+        "name": "Pawmot DLR 39",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/039/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pawmot DLR 39",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 150,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-040": {
+    "id": "me06-040",
+    "face": {
+      "front": {
+        "name": "Wattrel DLR 40",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/040/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wattrel DLR 40",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-041": {
+    "id": "me06-041",
+    "face": {
+      "front": {
+        "name": "Kilowattrel DLR 41",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/041/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kilowattrel DLR 41",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-042": {
+    "id": "me06-042",
+    "face": {
+      "front": {
+        "name": "Miraidon DLR 42",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/042/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Miraidon DLR 42",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-043": {
+    "id": "me06-043",
+    "face": {
+      "front": {
+        "name": "Drowzee DLR 43",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/043/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Drowzee DLR 43",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 80,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-044": {
+    "id": "me06-044",
+    "face": {
+      "front": {
+        "name": "Hypno DLR 44",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/044/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hypno DLR 44",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-045": {
+    "id": "me06-045",
+    "face": {
+      "front": {
+        "name": "Giratina DLR 45",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/045/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Giratina DLR 45",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 3,
+    "hp": 130,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-046": {
+    "id": "me06-046",
+    "face": {
+      "front": {
+        "name": "Golett DLR 46",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/046/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Golett DLR 46",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 3,
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-047": {
+    "id": "me06-047",
+    "face": {
+      "front": {
+        "name": "Mega Golurk ex DLR 47",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/047/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Golurk ex DLR 47",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 3,
+    "hp": 350,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-048": {
+    "id": "me06-048",
+    "face": {
+      "front": {
+        "name": "Enamorus DLR 48",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/048/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Enamorus DLR 48",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-049": {
+    "id": "me06-049",
+    "face": {
+      "front": {
+        "name": "Sandshrew DLR 49",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/049/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sandshrew DLR 49",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-050": {
+    "id": "me06-050",
+    "face": {
+      "front": {
+        "name": "Sandslash DLR 50",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/050/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sandslash DLR 50",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-051": {
+    "id": "me06-051",
+    "face": {
+      "front": {
+        "name": "Onix DLR 51",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/051/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Onix DLR 51",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 4,
+    "hp": 120,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-052": {
+    "id": "me06-052",
+    "face": {
+      "front": {
+        "name": "Steelix DLR 52",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/052/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Steelix DLR 52",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 4,
+    "hp": 190,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-053": {
+    "id": "me06-053",
+    "face": {
+      "front": {
+        "name": "Groudon DLR 53",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/053/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Groudon DLR 53",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 4,
+    "hp": 150,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-054": {
+    "id": "me06-054",
+    "face": {
+      "front": {
+        "name": "Landorus DLR 54",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/054/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Landorus DLR 54",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 130,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-055": {
+    "id": "me06-055",
+    "face": {
+      "front": {
+        "name": "Nidoran♀ DLR 55",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/055/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nidoran♀ DLR 55",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-056": {
+    "id": "me06-056",
+    "face": {
+      "front": {
+        "name": "Nidorina DLR 56",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/056/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nidorina DLR 56",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 90,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-057": {
+    "id": "me06-057",
+    "face": {
+      "front": {
+        "name": "Nidoqueen DLR 57",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/057/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nidoqueen DLR 57",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 3,
+    "hp": 170,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-058": {
+    "id": "me06-058",
+    "face": {
+      "front": {
+        "name": "Spinarak DLR 58",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/058/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Spinarak DLR 58",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-059": {
+    "id": "me06-059",
+    "face": {
+      "front": {
+        "name": "Ariados DLR 59",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/059/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Ariados DLR 59",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 100,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-060": {
+    "id": "me06-060",
+    "face": {
+      "front": {
+        "name": "Sableye DLR 60",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/060/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sableye DLR 60",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 80,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-061": {
+    "id": "me06-061",
+    "face": {
+      "front": {
+        "name": "Carvanha DLR 61",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/061/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Carvanha DLR 61",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-062": {
+    "id": "me06-062",
+    "face": {
+      "front": {
+        "name": "Sharpedo DLR 62",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/062/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sharpedo DLR 62",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-063": {
+    "id": "me06-063",
+    "face": {
+      "front": {
+        "name": "Darkrai DLR 63",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/063/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Darkrai DLR 63",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 120,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-064": {
+    "id": "me06-064",
+    "face": {
+      "front": {
+        "name": "Purrloin DLR 64",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/064/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Purrloin DLR 64",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-065": {
+    "id": "me06-065",
+    "face": {
+      "front": {
+        "name": "Liepard DLR 65",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/065/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Liepard DLR 65",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-066": {
+    "id": "me06-066",
+    "face": {
+      "front": {
+        "name": "Zorua DLR 66",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/066/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zorua DLR 66",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-067": {
+    "id": "me06-067",
+    "face": {
+      "front": {
+        "name": "Zoroark ex DLR 67",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/067/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zoroark ex DLR 67",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 2,
+    "hp": 270,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-068": {
+    "id": "me06-068",
+    "face": {
+      "front": {
+        "name": "Inkay DLR 68",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/068/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Inkay DLR 68",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-069": {
+    "id": "me06-069",
+    "face": {
+      "front": {
+        "name": "Mega Malamar ex DLR 69",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/069/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Malamar ex DLR 69",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 2,
+    "hp": 320,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-070": {
+    "id": "me06-070",
+    "face": {
+      "front": {
+        "name": "Morpeko DLR 70",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/070/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Morpeko DLR 70",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 80,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-071": {
+    "id": "me06-071",
+    "face": {
+      "front": {
+        "name": "Zarude DLR 71",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/071/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zarude DLR 71",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 130,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-072": {
+    "id": "me06-072",
+    "face": {
+      "front": {
+        "name": "Druddigon DLR 72",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/072/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Druddigon DLR 72",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 2,
+    "hp": 120,
+    "types": [
+      "Dragon"
+    ]
+  },
+  "me06-073": {
+    "id": "me06-073",
+    "face": {
+      "front": {
+        "name": "Jangmo-o DLR 73",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/073/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Jangmo-o DLR 73",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Dragon"
+    ]
+  },
+  "me06-074": {
+    "id": "me06-074",
+    "face": {
+      "front": {
+        "name": "Hakamo-o DLR 74",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/074/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Hakamo-o DLR 74",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 100,
+    "types": [
+      "Dragon"
+    ]
+  },
+  "me06-075": {
+    "id": "me06-075",
+    "face": {
+      "front": {
+        "name": "Kommo-o DLR 75",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/075/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kommo-o DLR 75",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 2,
+    "hp": 160,
+    "types": [
+      "Dragon"
+    ]
+  },
+  "me06-076": {
+    "id": "me06-076",
+    "face": {
+      "front": {
+        "name": "Cyclizar DLR 76",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/076/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Cyclizar DLR 76",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Dragon"
+    ]
+  },
+  "me06-077": {
+    "id": "me06-077",
+    "face": {
+      "front": {
+        "name": "Tauros DLR 77",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/077/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tauros DLR 77",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 130,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-078": {
+    "id": "me06-078",
+    "face": {
+      "front": {
+        "name": "Eevee DLR 78",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/078/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Eevee DLR 78",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-079": {
+    "id": "me06-079",
+    "face": {
+      "front": {
+        "name": "Delibird DLR 79",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/079/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Delibird DLR 79",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-080": {
+    "id": "me06-080",
+    "face": {
+      "front": {
+        "name": "Azurill DLR 80",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/080/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Azurill DLR 80",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 0,
+    "hp": 30,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-081": {
+    "id": "me06-081",
+    "face": {
+      "front": {
+        "name": "Swablu DLR 81",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/081/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Swablu DLR 81",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 50,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-082": {
+    "id": "me06-082",
+    "face": {
+      "front": {
+        "name": "Altaria DLR 82",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/082/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Altaria DLR 82",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Rare",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-083": {
+    "id": "me06-083",
+    "face": {
+      "front": {
+        "name": "Kecleon DLR 83",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/083/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kecleon DLR 83",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 2,
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-084": {
+    "id": "me06-084",
+    "face": {
+      "front": {
+        "name": "Mega Rayquaza ex DLR 84",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/084/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Rayquaza ex DLR 84",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 2,
+    "hp": 280,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-085": {
+    "id": "me06-085",
+    "face": {
+      "front": {
+        "name": "Tornadus DLR 85",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/085/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tornadus DLR 85",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-086": {
+    "id": "me06-086",
+    "face": {
+      "front": {
+        "name": "Fletchling DLR 86",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/086/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fletchling DLR 86",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-087": {
+    "id": "me06-087",
+    "face": {
+      "front": {
+        "name": "Fletchinder DLR 87",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/087/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Fletchinder DLR 87",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "Retreat cost": 0,
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-088": {
+    "id": "me06-088",
+    "face": {
+      "front": {
+        "name": "Talonflame ex DLR 88",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/088/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Talonflame ex DLR 88",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Double rare",
+    "Retreat cost": 0,
+    "hp": 280,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-089": {
+    "id": "me06-089",
+    "face": {
+      "front": {
+        "name": "Aarune DLR 89",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/089/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Aarune DLR 89",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-090": {
+    "id": "me06-090",
+    "face": {
+      "front": {
+        "name": "Adventure Lantern DLR 90",
+        "type": "Trainer - Item",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/090/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Adventure Lantern DLR 90",
+    "type": "Trainer - Item",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-091": {
+    "id": "me06-091",
+    "face": {
+      "front": {
+        "name": "Custom Vest DLR 91",
+        "type": "Trainer - Pokemon tool",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/091/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Custom Vest DLR 91",
+    "type": "Trainer - Pokemon tool",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-092": {
+    "id": "me06-092",
+    "face": {
+      "front": {
+        "name": "Emcee's Hype DLR 92",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/092/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Emcee's Hype DLR 92",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "hp": 0,
+    "types": []
+  },
+  "me06-093": {
+    "id": "me06-093",
+    "face": {
+      "front": {
+        "name": "Grisham DLR 93",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/093/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Grisham DLR 93",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-094": {
+    "id": "me06-094",
+    "face": {
+      "front": {
+        "name": "Legendary Pyroduct DLR 94",
+        "type": "Trainer - Stadium",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/094/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Legendary Pyroduct DLR 94",
+    "type": "Trainer - Stadium",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-095": {
+    "id": "me06-095",
+    "face": {
+      "front": {
+        "name": "Legendary Pyroduct DLR 95",
+        "type": "Trainer - Stadium",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/095/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Legendary Pyroduct DLR 95",
+    "type": "Trainer - Stadium",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-096": {
+    "id": "me06-096",
+    "face": {
+      "front": {
+        "name": "Legendary Summit DLR 96",
+        "type": "Trainer - Stadium",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/096/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Legendary Summit DLR 96",
+    "type": "Trainer - Stadium",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-097": {
+    "id": "me06-097",
+    "face": {
+      "front": {
+        "name": "Legendary Summit DLR 97",
+        "type": "Trainer - Stadium",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/097/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Legendary Summit DLR 97",
+    "type": "Trainer - Stadium",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-098": {
+    "id": "me06-098",
+    "face": {
+      "front": {
+        "name": "Legendary Trench DLR 98",
+        "type": "Trainer - Stadium",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/098/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Legendary Trench DLR 98",
+    "type": "Trainer - Stadium",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-099": {
+    "id": "me06-099",
+    "face": {
+      "front": {
+        "name": "Legendary Trench DLR 99",
+        "type": "Trainer - Stadium",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/099/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Legendary Trench DLR 99",
+    "type": "Trainer - Stadium",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-100": {
+    "id": "me06-100",
+    "face": {
+      "front": {
+        "name": "Mega Rayquaza Cap DLR 100",
+        "type": "Trainer - Pokemon tool",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/100/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Rayquaza Cap DLR 100",
+    "type": "Trainer - Pokemon tool",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-101": {
+    "id": "me06-101",
+    "face": {
+      "front": {
+        "name": "Tasty Rice Ball DLR 101",
+        "type": "Trainer - Item",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/101/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tasty Rice Ball DLR 101",
+    "type": "Trainer - Item",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Common",
+    "hp": 0,
+    "types": []
+  },
+  "me06-102": {
+    "id": "me06-102",
+    "face": {
+      "front": {
+        "name": "Tate & Liza's Training DLR 102",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/102/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tate & Liza's Training DLR 102",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-103": {
+    "id": "me06-103",
+    "face": {
+      "front": {
+        "name": "Zinnia's Trust DLR 103",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/103/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zinnia's Trust DLR 103",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Uncommon",
+    "hp": 0,
+    "types": []
+  },
+  "me06-104": {
+    "id": "me06-104",
+    "face": {
+      "front": {
+        "name": "Masquerain DLR 104",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/104/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Masquerain DLR 104",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-105": {
+    "id": "me06-105",
+    "face": {
+      "front": {
+        "name": "Sprigatito DLR 105",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/105/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Sprigatito DLR 105",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-106": {
+    "id": "me06-106",
+    "face": {
+      "front": {
+        "name": "Growlithe DLR 106",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/106/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Growlithe DLR 106",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 2,
+    "hp": 80,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-107": {
+    "id": "me06-107",
+    "face": {
+      "front": {
+        "name": "Magmortar DLR 107",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/107/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Magmortar DLR 107",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 3,
+    "hp": 140,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-108": {
+    "id": "me06-108",
+    "face": {
+      "front": {
+        "name": "Electivire DLR 108",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/108/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Electivire DLR 108",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 3,
+    "hp": 140,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-109": {
+    "id": "me06-109",
+    "face": {
+      "front": {
+        "name": "Pincurchin DLR 109",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/109/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pincurchin DLR 109",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-110": {
+    "id": "me06-110",
+    "face": {
+      "front": {
+        "name": "Enamorus DLR 110",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/110/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Enamorus DLR 110",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-111": {
+    "id": "me06-111",
+    "face": {
+      "front": {
+        "name": "Groudon DLR 111",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/111/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Groudon DLR 111",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 4,
+    "hp": 150,
+    "types": [
+      "Fighting"
+    ]
+  },
+  "me06-112": {
+    "id": "me06-112",
+    "face": {
+      "front": {
+        "name": "Zorua DLR 112",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/112/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zorua DLR 112",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-113": {
+    "id": "me06-113",
+    "face": {
+      "front": {
+        "name": "Inkay DLR 113",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/113/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Inkay DLR 113",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-114": {
+    "id": "me06-114",
+    "face": {
+      "front": {
+        "name": "Eevee DLR 114",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/114/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Eevee DLR 114",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-115": {
+    "id": "me06-115",
+    "face": {
+      "front": {
+        "name": "Azurill DLR 115",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/115/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Azurill DLR 115",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 0,
+    "hp": 30,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-116": {
+    "id": "me06-116",
+    "face": {
+      "front": {
+        "name": "Altaria DLR 116",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/116/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Altaria DLR 116",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 1,
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-117": {
+    "id": "me06-117",
+    "face": {
+      "front": {
+        "name": "Kecleon DLR 117",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/117/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Kecleon DLR 117",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Illustration rare",
+    "Retreat cost": 2,
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-118": {
+    "id": "me06-118",
+    "face": {
+      "front": {
+        "name": "Mega Golisopod ex DLR 118",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/118/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Golisopod ex DLR 118",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 3,
+    "hp": 340,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-119": {
+    "id": "me06-119",
+    "face": {
+      "front": {
+        "name": "Heat Rotom ex DLR 119",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/119/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Heat Rotom ex DLR 119",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 1,
+    "hp": 190,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-120": {
+    "id": "me06-120",
+    "face": {
+      "front": {
+        "name": "Wishiwashi ex DLR 120",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/120/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Wishiwashi ex DLR 120",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 3,
+    "hp": 260,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-121": {
+    "id": "me06-121",
+    "face": {
+      "front": {
+        "name": "Raikou ex DLR 121",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/121/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Raikou ex DLR 121",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 0,
+    "hp": 200,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-122": {
+    "id": "me06-122",
+    "face": {
+      "front": {
+        "name": "Mega Golurk ex DLR 122",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/122/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Golurk ex DLR 122",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 3,
+    "hp": 350,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-123": {
+    "id": "me06-123",
+    "face": {
+      "front": {
+        "name": "Mega Malamar ex DLR 123",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/123/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Malamar ex DLR 123",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 2,
+    "hp": 320,
+    "types": [
+      "Darkness"
+    ]
+  },
+  "me06-124": {
+    "id": "me06-124",
+    "face": {
+      "front": {
+        "name": "Talonflame ex DLR 124",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/124/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Talonflame ex DLR 124",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "Retreat cost": 0,
+    "hp": 280,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-125": {
+    "id": "me06-125",
+    "face": {
+      "front": {
+        "name": "Aarune DLR 125",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/125/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Aarune DLR 125",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-126": {
+    "id": "me06-126",
+    "face": {
+      "front": {
+        "name": "Adventure Lantern DLR 126",
+        "type": "Trainer - Item",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/126/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Adventure Lantern DLR 126",
+    "type": "Trainer - Item",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-127": {
+    "id": "me06-127",
+    "face": {
+      "front": {
+        "name": "Custom Vest DLR 127",
+        "type": "Trainer - Pokemon tool",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/127/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Custom Vest DLR 127",
+    "type": "Trainer - Pokemon tool",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-128": {
+    "id": "me06-128",
+    "face": {
+      "front": {
+        "name": "Emcee's Hype DLR 128",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/128/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Emcee's Hype DLR 128",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-129": {
+    "id": "me06-129",
+    "face": {
+      "front": {
+        "name": "Pokémon Catcher DLR 129",
+        "type": "Trainer - Item",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/129/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Pokémon Catcher DLR 129",
+    "type": "Trainer - Item",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-130": {
+    "id": "me06-130",
+    "face": {
+      "front": {
+        "name": "Tate & Liza's Training DLR 130",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/130/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Tate & Liza's Training DLR 130",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-131": {
+    "id": "me06-131",
+    "face": {
+      "front": {
+        "name": "Zinnia's Trust DLR 131",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/131/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zinnia's Trust DLR 131",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-132": {
+    "id": "me06-132",
+    "face": {
+      "front": {
+        "name": "Bubbly Water Energy DLR 132",
+        "type": "Energy",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/132/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Bubbly Water Energy DLR 132",
+    "type": "Energy",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": [
+      "Water"
+    ]
+  },
+  "me06-133": {
+    "id": "me06-133",
+    "face": {
+      "front": {
+        "name": "Growing Grass Energy DLR 133",
+        "type": "Energy",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/133/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Growing Grass Energy DLR 133",
+    "type": "Energy",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-134": {
+    "id": "me06-134",
+    "face": {
+      "front": {
+        "name": "Nitro Fire Energy DLR 134",
+        "type": "Energy",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/134/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Nitro Fire Energy DLR 134",
+    "type": "Energy",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Ultra Rare",
+    "hp": 0,
+    "types": [
+      "Fire"
+    ]
+  },
+  "me06-135": {
+    "id": "me06-135",
+    "face": {
+      "front": {
+        "name": "Mega Golisopod ex DLR 135",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/135/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Golisopod ex DLR 135",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Special illustration rare",
+    "Retreat cost": 3,
+    "hp": 340,
+    "types": [
+      "Grass"
+    ]
+  },
+  "me06-136": {
+    "id": "me06-136",
+    "face": {
+      "front": {
+        "name": "Raikou ex DLR 136",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/136/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Raikou ex DLR 136",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Special illustration rare",
+    "Retreat cost": 0,
+    "hp": 200,
+    "types": [
+      "Lightning"
+    ]
+  },
+  "me06-137": {
+    "id": "me06-137",
+    "face": {
+      "front": {
+        "name": "Mega Golurk ex DLR 137",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/137/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Golurk ex DLR 137",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Special illustration rare",
+    "Retreat cost": 3,
+    "hp": 350,
+    "types": [
+      "Psychic"
+    ]
+  },
+  "me06-138": {
+    "id": "me06-138",
+    "face": {
+      "front": {
+        "name": "Mega Rayquaza ex DLR 138",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/138/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Rayquaza ex DLR 138",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Special illustration rare",
+    "Retreat cost": 2,
+    "hp": 280,
+    "types": [
+      "Colorless"
+    ]
+  },
+  "me06-139": {
+    "id": "me06-139",
+    "face": {
+      "front": {
+        "name": "Aarune DLR 139",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/139/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Aarune DLR 139",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Special illustration rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-140": {
+    "id": "me06-140",
+    "face": {
+      "front": {
+        "name": "Zinnia's Trust DLR 140",
+        "type": "Trainer - Supporter",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/140/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Zinnia's Trust DLR 140",
+    "type": "Trainer - Supporter",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Special illustration rare",
+    "hp": 0,
+    "types": []
+  },
+  "me06-141": {
+    "id": "me06-141",
+    "face": {
+      "front": {
+        "name": "Mega Rayquaza ex DLR 141",
+        "type": "Pokemon",
+        "cost": 0,
+        "image": "https://assets.tcgdex.net/en/me/me06/141/high.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Mega Rayquaza ex DLR 141",
+    "type": "Pokemon",
+    "cost": 0,
+    "set": "me06",
+    "rarity": "Mega Hyper Rare",
+    "Retreat cost": 2,
+    "hp": 280,
+    "types": [
+      "Colorless"
+    ]
+  },
   "base6-1": {
     "id": "base6-1",
     "aliasOf": "lc-1"

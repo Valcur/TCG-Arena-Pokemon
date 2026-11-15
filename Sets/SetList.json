@@ -676,8 +676,7 @@
       "serie": "me",
       "releaseDate": "2026-11-06",
       "total": 141,
-      "cards": 141,
-      "noImage": 141
+      "cards": 141
     },
     "mee": {
       "name": "Mega Evolution Energy",
@@ -1524,5 +1523,5 @@
       "cards": 216
     }
   },
-  "updatedAt": "2026-11-08T14:01:36.357Z"
+  "updatedAt": "2026-11-15T14:28:51.024Z"
 }

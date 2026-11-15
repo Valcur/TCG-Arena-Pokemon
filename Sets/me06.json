@@ -16,53 +16,8 @@
       "total": 141
     }
   },
-  "updatedAt": "2026-11-08T14:01:36.356Z",
+  "updatedAt": "2026-11-15T14:28:51.024Z",
   "cards": {
-    "me06-004": {
-      "id": "me06-004",
-      "localId": "004",
-      "set": "me06",
-      "name": "Cacnea",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 70,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-006": {
-      "id": "me06-006",
-      "localId": "006",
-      "set": "me06",
-      "name": "Combee",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 50,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-003": {
-      "id": "me06-003",
-      "localId": "003",
-      "set": "me06",
-      "name": "Masquerain",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Common",
-      "hp": 110,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
     "me06-001": {
       "id": "me06-001",
       "localId": "001",
@@ -76,7 +31,8 @@
         "Grass"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/001"
     },
     "me06-002": {
       "id": "me06-002",
@@ -91,7 +47,40 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/002"
+    },
+    "me06-003": {
+      "id": "me06-003",
+      "localId": "003",
+      "set": "me06",
+      "name": "Masquerain",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Common",
+      "hp": 110,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/003"
+    },
+    "me06-004": {
+      "id": "me06-004",
+      "localId": "004",
+      "set": "me06",
+      "name": "Cacnea",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/004"
     },
     "me06-005": {
       "id": "me06-005",
@@ -106,7 +95,24 @@
         "Grass"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/005"
+    },
+    "me06-006": {
+      "id": "me06-006",
+      "localId": "006",
+      "set": "me06",
+      "name": "Combee",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 50,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/006"
     },
     "me06-007": {
       "id": "me06-007",
@@ -121,7 +127,8 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/007"
     },
     "me06-008": {
       "id": "me06-008",
@@ -136,22 +143,8 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-011": {
-      "id": "me06-011",
-      "localId": "011",
-      "set": "me06",
-      "name": "Mega Golisopod ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Double rare",
-      "hp": 340,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/008"
     },
     "me06-009": {
       "id": "me06-009",
@@ -166,22 +159,8 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-012": {
-      "id": "me06-012",
-      "localId": "012",
-      "set": "me06",
-      "name": "Sprigatito",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 70,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/009"
     },
     "me06-010": {
       "id": "me06-010",
@@ -196,7 +175,40 @@
         "Grass"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/010"
+    },
+    "me06-011": {
+      "id": "me06-011",
+      "localId": "011",
+      "set": "me06",
+      "name": "Mega Golisopod ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Double rare",
+      "hp": 340,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/011"
+    },
+    "me06-012": {
+      "id": "me06-012",
+      "localId": "012",
+      "set": "me06",
+      "name": "Sprigatito",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/012"
     },
     "me06-013": {
       "id": "me06-013",
@@ -211,22 +223,8 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-015": {
-      "id": "me06-015",
-      "localId": "015",
-      "set": "me06",
-      "name": "Smoliv",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/013"
     },
     "me06-014": {
       "id": "me06-014",
@@ -241,7 +239,24 @@
         "Grass"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/014"
+    },
+    "me06-015": {
+      "id": "me06-015",
+      "localId": "015",
+      "set": "me06",
+      "name": "Smoliv",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/015"
     },
     "me06-016": {
       "id": "me06-016",
@@ -256,22 +271,8 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-018": {
-      "id": "me06-018",
-      "localId": "018",
-      "set": "me06",
-      "name": "Growlithe",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 80,
-      "types": [
-        "Fire"
-      ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/016"
     },
     "me06-017": {
       "id": "me06-017",
@@ -286,7 +287,24 @@
         "Grass"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/017"
+    },
+    "me06-018": {
+      "id": "me06-018",
+      "localId": "018",
+      "set": "me06",
+      "name": "Growlithe",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 80,
+      "types": [
+        "Fire"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/018"
     },
     "me06-019": {
       "id": "me06-019",
@@ -301,22 +319,8 @@
         "Fire"
       ],
       "retreat": 4,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-021": {
-      "id": "me06-021",
-      "localId": "021",
-      "set": "me06",
-      "name": "Magmortar",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Rare",
-      "hp": 140,
-      "types": [
-        "Fire"
-      ],
-      "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/019"
     },
     "me06-020": {
       "id": "me06-020",
@@ -331,7 +335,24 @@
         "Fire"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/020"
+    },
+    "me06-021": {
+      "id": "me06-021",
+      "localId": "021",
+      "set": "me06",
+      "name": "Magmortar",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Rare",
+      "hp": 140,
+      "types": [
+        "Fire"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/021"
     },
     "me06-022": {
       "id": "me06-022",
@@ -346,7 +367,8 @@
         "Fire"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/022"
     },
     "me06-023": {
       "id": "me06-023",
@@ -361,7 +383,8 @@
         "Fire"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/023"
     },
     "me06-024": {
       "id": "me06-024",
@@ -376,7 +399,8 @@
         "Fire"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/024"
     },
     "me06-025": {
       "id": "me06-025",
@@ -391,7 +415,8 @@
         "Water"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/025"
     },
     "me06-026": {
       "id": "me06-026",
@@ -406,7 +431,8 @@
         "Water"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/026"
     },
     "me06-027": {
       "id": "me06-027",
@@ -421,7 +447,8 @@
         "Water"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/027"
     },
     "me06-028": {
       "id": "me06-028",
@@ -436,7 +463,8 @@
         "Water"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/028"
     },
     "me06-029": {
       "id": "me06-029",
@@ -451,7 +479,8 @@
         "Water"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/029"
     },
     "me06-030": {
       "id": "me06-030",
@@ -466,22 +495,8 @@
         "Lightning"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-032": {
-      "id": "me06-032",
-      "localId": "032",
-      "set": "me06",
-      "name": "Jolteon",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Uncommon",
-      "hp": 110,
-      "types": [
-        "Lightning"
-      ],
-      "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/030"
     },
     "me06-031": {
       "id": "me06-031",
@@ -496,7 +511,24 @@
         "Lightning"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/031"
+    },
+    "me06-032": {
+      "id": "me06-032",
+      "localId": "032",
+      "set": "me06",
+      "name": "Jolteon",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Uncommon",
+      "hp": 110,
+      "types": [
+        "Lightning"
+      ],
+      "retreat": 0,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/032"
     },
     "me06-033": {
       "id": "me06-033",
@@ -511,7 +543,8 @@
         "Lightning"
       ],
       "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/033"
     },
     "me06-034": {
       "id": "me06-034",
@@ -526,7 +559,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/034"
     },
     "me06-035": {
       "id": "me06-035",
@@ -541,7 +575,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/035"
     },
     "me06-036": {
       "id": "me06-036",
@@ -556,7 +591,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/036"
     },
     "me06-037": {
       "id": "me06-037",
@@ -571,7 +607,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/037"
     },
     "me06-038": {
       "id": "me06-038",
@@ -586,22 +623,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-040": {
-      "id": "me06-040",
-      "localId": "040",
-      "set": "me06",
-      "name": "Wattrel",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
-      "types": [
-        "Lightning"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/038"
     },
     "me06-039": {
       "id": "me06-039",
@@ -616,7 +639,24 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/039"
+    },
+    "me06-040": {
+      "id": "me06-040",
+      "localId": "040",
+      "set": "me06",
+      "name": "Wattrel",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Lightning"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/040"
     },
     "me06-041": {
       "id": "me06-041",
@@ -631,7 +671,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/041"
     },
     "me06-042": {
       "id": "me06-042",
@@ -646,7 +687,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/042"
     },
     "me06-043": {
       "id": "me06-043",
@@ -661,7 +703,8 @@
         "Psychic"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/043"
     },
     "me06-044": {
       "id": "me06-044",
@@ -676,7 +719,8 @@
         "Psychic"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/044"
     },
     "me06-045": {
       "id": "me06-045",
@@ -691,22 +735,8 @@
         "Psychic"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-047": {
-      "id": "me06-047",
-      "localId": "047",
-      "set": "me06",
-      "name": "Mega Golurk ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Double rare",
-      "hp": 350,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/045"
     },
     "me06-046": {
       "id": "me06-046",
@@ -721,7 +751,24 @@
         "Psychic"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/046"
+    },
+    "me06-047": {
+      "id": "me06-047",
+      "localId": "047",
+      "set": "me06",
+      "name": "Mega Golurk ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Double rare",
+      "hp": 350,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/047"
     },
     "me06-048": {
       "id": "me06-048",
@@ -736,7 +783,8 @@
         "Psychic"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/048"
     },
     "me06-049": {
       "id": "me06-049",
@@ -751,37 +799,8 @@
         "Fighting"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-052": {
-      "id": "me06-052",
-      "localId": "052",
-      "set": "me06",
-      "name": "Steelix",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Rare",
-      "hp": 190,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 4,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-051": {
-      "id": "me06-051",
-      "localId": "051",
-      "set": "me06",
-      "name": "Onix",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 120,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 4,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/049"
     },
     "me06-050": {
       "id": "me06-050",
@@ -796,7 +815,40 @@
         "Fighting"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/050"
+    },
+    "me06-051": {
+      "id": "me06-051",
+      "localId": "051",
+      "set": "me06",
+      "name": "Onix",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 120,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 4,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/051"
+    },
+    "me06-052": {
+      "id": "me06-052",
+      "localId": "052",
+      "set": "me06",
+      "name": "Steelix",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Rare",
+      "hp": 190,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 4,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/052"
     },
     "me06-053": {
       "id": "me06-053",
@@ -811,7 +863,8 @@
         "Fighting"
       ],
       "retreat": 4,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/053"
     },
     "me06-054": {
       "id": "me06-054",
@@ -826,22 +879,8 @@
         "Fighting"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-056": {
-      "id": "me06-056",
-      "localId": "056",
-      "set": "me06",
-      "name": "Nidorina",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Common",
-      "hp": 90,
-      "types": [
-        "Darkness"
-      ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/054"
     },
     "me06-055": {
       "id": "me06-055",
@@ -856,7 +895,24 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/055"
+    },
+    "me06-056": {
+      "id": "me06-056",
+      "localId": "056",
+      "set": "me06",
+      "name": "Nidorina",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Common",
+      "hp": 90,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/056"
     },
     "me06-057": {
       "id": "me06-057",
@@ -871,22 +927,8 @@
         "Darkness"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-059": {
-      "id": "me06-059",
-      "localId": "059",
-      "set": "me06",
-      "name": "Ariados",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Common",
-      "hp": 100,
-      "types": [
-        "Darkness"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/057"
     },
     "me06-058": {
       "id": "me06-058",
@@ -901,7 +943,24 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/058"
+    },
+    "me06-059": {
+      "id": "me06-059",
+      "localId": "059",
+      "set": "me06",
+      "name": "Ariados",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Common",
+      "hp": 100,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/059"
     },
     "me06-060": {
       "id": "me06-060",
@@ -916,37 +975,8 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-063": {
-      "id": "me06-063",
-      "localId": "063",
-      "set": "me06",
-      "name": "Darkrai",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Uncommon",
-      "hp": 120,
-      "types": [
-        "Darkness"
-      ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-062": {
-      "id": "me06-062",
-      "localId": "062",
-      "set": "me06",
-      "name": "Sharpedo",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Common",
-      "hp": 120,
-      "types": [
-        "Darkness"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/060"
     },
     "me06-061": {
       "id": "me06-061",
@@ -961,22 +991,40 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/061"
     },
-    "me06-065": {
-      "id": "me06-065",
-      "localId": "065",
+    "me06-062": {
+      "id": "me06-062",
+      "localId": "062",
       "set": "me06",
-      "name": "Liepard",
+      "name": "Sharpedo",
       "category": "Pokemon",
       "stage": "Stage1",
       "rarity": "Common",
-      "hp": 110,
+      "hp": 120,
       "types": [
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/062"
+    },
+    "me06-063": {
+      "id": "me06-063",
+      "localId": "063",
+      "set": "me06",
+      "name": "Darkrai",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Uncommon",
+      "hp": 120,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/063"
     },
     "me06-064": {
       "id": "me06-064",
@@ -991,7 +1039,24 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/064"
+    },
+    "me06-065": {
+      "id": "me06-065",
+      "localId": "065",
+      "set": "me06",
+      "name": "Liepard",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Common",
+      "hp": 110,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/065"
     },
     "me06-066": {
       "id": "me06-066",
@@ -1006,7 +1071,8 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/066"
     },
     "me06-067": {
       "id": "me06-067",
@@ -1021,7 +1087,8 @@
         "Darkness"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/067"
     },
     "me06-068": {
       "id": "me06-068",
@@ -1036,7 +1103,8 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/068"
     },
     "me06-069": {
       "id": "me06-069",
@@ -1051,7 +1119,8 @@
         "Darkness"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/069"
     },
     "me06-070": {
       "id": "me06-070",
@@ -1066,7 +1135,8 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/070"
     },
     "me06-071": {
       "id": "me06-071",
@@ -1081,7 +1151,8 @@
         "Darkness"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/071"
     },
     "me06-072": {
       "id": "me06-072",
@@ -1096,7 +1167,8 @@
         "Dragon"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/072"
     },
     "me06-073": {
       "id": "me06-073",
@@ -1111,22 +1183,8 @@
         "Dragon"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-075": {
-      "id": "me06-075",
-      "localId": "075",
-      "set": "me06",
-      "name": "Kommo-o",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 160,
-      "types": [
-        "Dragon"
-      ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/073"
     },
     "me06-074": {
       "id": "me06-074",
@@ -1141,7 +1199,24 @@
         "Dragon"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/074"
+    },
+    "me06-075": {
+      "id": "me06-075",
+      "localId": "075",
+      "set": "me06",
+      "name": "Kommo-o",
+      "category": "Pokemon",
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 160,
+      "types": [
+        "Dragon"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/075"
     },
     "me06-076": {
       "id": "me06-076",
@@ -1156,7 +1231,8 @@
         "Dragon"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/076"
     },
     "me06-077": {
       "id": "me06-077",
@@ -1171,7 +1247,8 @@
         "Colorless"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/077"
     },
     "me06-078": {
       "id": "me06-078",
@@ -1186,7 +1263,8 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/078"
     },
     "me06-079": {
       "id": "me06-079",
@@ -1201,22 +1279,8 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-081": {
-      "id": "me06-081",
-      "localId": "081",
-      "set": "me06",
-      "name": "Swablu",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 50,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/079"
     },
     "me06-080": {
       "id": "me06-080",
@@ -1231,22 +1295,24 @@
         "Colorless"
       ],
       "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/080"
     },
-    "me06-083": {
-      "id": "me06-083",
-      "localId": "083",
+    "me06-081": {
+      "id": "me06-081",
+      "localId": "081",
       "set": "me06",
-      "name": "Kecleon",
+      "name": "Swablu",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Common",
-      "hp": 90,
+      "hp": 50,
       "types": [
         "Colorless"
       ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/081"
     },
     "me06-082": {
       "id": "me06-082",
@@ -1261,7 +1327,24 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/082"
+    },
+    "me06-083": {
+      "id": "me06-083",
+      "localId": "083",
+      "set": "me06",
+      "name": "Kecleon",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 90,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/083"
     },
     "me06-084": {
       "id": "me06-084",
@@ -1276,7 +1359,8 @@
         "Colorless"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/084"
     },
     "me06-085": {
       "id": "me06-085",
@@ -1291,7 +1375,8 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/085"
     },
     "me06-086": {
       "id": "me06-086",
@@ -1306,32 +1391,8 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-089": {
-      "id": "me06-089",
-      "localId": "089",
-      "set": "me06",
-      "name": "Aarune",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-088": {
-      "id": "me06-088",
-      "localId": "088",
-      "set": "me06",
-      "name": "Talonflame ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Double rare",
-      "hp": 280,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/086"
     },
     "me06-087": {
       "id": "me06-087",
@@ -1346,7 +1407,35 @@
         "Colorless"
       ],
       "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/087"
+    },
+    "me06-088": {
+      "id": "me06-088",
+      "localId": "088",
+      "set": "me06",
+      "name": "Talonflame ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Double rare",
+      "hp": 280,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 0,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/088"
+    },
+    "me06-089": {
+      "id": "me06-089",
+      "localId": "089",
+      "set": "me06",
+      "name": "Aarune",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "rarity": "Uncommon",
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/089"
     },
     "me06-090": {
       "id": "me06-090",
@@ -1356,7 +1445,8 @@
       "category": "Trainer",
       "trainerType": "Item",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/090"
     },
     "me06-091": {
       "id": "me06-091",
@@ -1366,7 +1456,8 @@
       "category": "Trainer",
       "trainerType": "Tool",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/091"
     },
     "me06-092": {
       "id": "me06-092",
@@ -1376,7 +1467,8 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Common",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/092"
     },
     "me06-093": {
       "id": "me06-093",
@@ -1386,17 +1478,8 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-095": {
-      "id": "me06-095",
-      "localId": "095",
-      "set": "me06",
-      "name": "Legendary Pyroduct",
-      "category": "Trainer",
-      "trainerType": "Stadium",
-      "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/093"
     },
     "me06-094": {
       "id": "me06-094",
@@ -1406,7 +1489,19 @@
       "category": "Trainer",
       "trainerType": "Stadium",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/094"
+    },
+    "me06-095": {
+      "id": "me06-095",
+      "localId": "095",
+      "set": "me06",
+      "name": "Legendary Pyroduct",
+      "category": "Trainer",
+      "trainerType": "Stadium",
+      "rarity": "Uncommon",
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/095"
     },
     "me06-096": {
       "id": "me06-096",
@@ -1416,7 +1511,8 @@
       "category": "Trainer",
       "trainerType": "Stadium",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/096"
     },
     "me06-097": {
       "id": "me06-097",
@@ -1426,17 +1522,8 @@
       "category": "Trainer",
       "trainerType": "Stadium",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-099": {
-      "id": "me06-099",
-      "localId": "099",
-      "set": "me06",
-      "name": "Legendary Trench",
-      "category": "Trainer",
-      "trainerType": "Stadium",
-      "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/097"
     },
     "me06-098": {
       "id": "me06-098",
@@ -1446,7 +1533,19 @@
       "category": "Trainer",
       "trainerType": "Stadium",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/098"
+    },
+    "me06-099": {
+      "id": "me06-099",
+      "localId": "099",
+      "set": "me06",
+      "name": "Legendary Trench",
+      "category": "Trainer",
+      "trainerType": "Stadium",
+      "rarity": "Uncommon",
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/099"
     },
     "me06-100": {
       "id": "me06-100",
@@ -1456,7 +1555,8 @@
       "category": "Trainer",
       "trainerType": "Tool",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/100"
     },
     "me06-101": {
       "id": "me06-101",
@@ -1466,7 +1566,8 @@
       "category": "Trainer",
       "trainerType": "Item",
       "rarity": "Common",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/101"
     },
     "me06-102": {
       "id": "me06-102",
@@ -1476,22 +1577,19 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/102"
     },
-    "me06-105": {
-      "id": "me06-105",
-      "localId": "105",
+    "me06-103": {
+      "id": "me06-103",
+      "localId": "103",
       "set": "me06",
-      "name": "Sprigatito",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Illustration rare",
-      "hp": 70,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "name": "Zinnia's Trust",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "rarity": "Uncommon",
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/103"
     },
     "me06-104": {
       "id": "me06-104",
@@ -1506,17 +1604,24 @@
         "Grass"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/104"
     },
-    "me06-103": {
-      "id": "me06-103",
-      "localId": "103",
+    "me06-105": {
+      "id": "me06-105",
+      "localId": "105",
       "set": "me06",
-      "name": "Zinnia's Trust",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Uncommon",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "name": "Sprigatito",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Illustration rare",
+      "hp": 70,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/105"
     },
     "me06-106": {
       "id": "me06-106",
@@ -1531,7 +1636,8 @@
         "Fire"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/106"
     },
     "me06-107": {
       "id": "me06-107",
@@ -1546,7 +1652,8 @@
         "Fire"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/107"
     },
     "me06-108": {
       "id": "me06-108",
@@ -1561,7 +1668,8 @@
         "Lightning"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/108"
     },
     "me06-109": {
       "id": "me06-109",
@@ -1576,22 +1684,8 @@
         "Lightning"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-111": {
-      "id": "me06-111",
-      "localId": "111",
-      "set": "me06",
-      "name": "Groudon",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Illustration rare",
-      "hp": 150,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 4,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/109"
     },
     "me06-110": {
       "id": "me06-110",
@@ -1606,22 +1700,24 @@
         "Psychic"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/110"
     },
-    "me06-113": {
-      "id": "me06-113",
-      "localId": "113",
+    "me06-111": {
+      "id": "me06-111",
+      "localId": "111",
       "set": "me06",
-      "name": "Inkay",
+      "name": "Groudon",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Illustration rare",
-      "hp": 60,
+      "hp": 150,
       "types": [
-        "Darkness"
+        "Fighting"
       ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "retreat": 4,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/111"
     },
     "me06-112": {
       "id": "me06-112",
@@ -1636,7 +1732,24 @@
         "Darkness"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/112"
+    },
+    "me06-113": {
+      "id": "me06-113",
+      "localId": "113",
+      "set": "me06",
+      "name": "Inkay",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Illustration rare",
+      "hp": 60,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/113"
     },
     "me06-114": {
       "id": "me06-114",
@@ -1651,7 +1764,8 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/114"
     },
     "me06-115": {
       "id": "me06-115",
@@ -1666,7 +1780,8 @@
         "Colorless"
       ],
       "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/115"
     },
     "me06-116": {
       "id": "me06-116",
@@ -1681,7 +1796,8 @@
         "Colorless"
       ],
       "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/116"
     },
     "me06-117": {
       "id": "me06-117",
@@ -1696,22 +1812,8 @@
         "Colorless"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-119": {
-      "id": "me06-119",
-      "localId": "119",
-      "set": "me06",
-      "name": "Heat Rotom ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Ultra Rare",
-      "hp": 190,
-      "types": [
-        "Fire"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/117"
     },
     "me06-118": {
       "id": "me06-118",
@@ -1726,7 +1828,24 @@
         "Grass"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/118"
+    },
+    "me06-119": {
+      "id": "me06-119",
+      "localId": "119",
+      "set": "me06",
+      "name": "Heat Rotom ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Ultra Rare",
+      "hp": 190,
+      "types": [
+        "Fire"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/119"
     },
     "me06-120": {
       "id": "me06-120",
@@ -1741,52 +1860,8 @@
         "Water"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-123": {
-      "id": "me06-123",
-      "localId": "123",
-      "set": "me06",
-      "name": "Mega Malamar ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Ultra Rare",
-      "hp": 320,
-      "types": [
-        "Darkness"
-      ],
-      "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-122": {
-      "id": "me06-122",
-      "localId": "122",
-      "set": "me06",
-      "name": "Mega Golurk ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Ultra Rare",
-      "hp": 350,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-124": {
-      "id": "me06-124",
-      "localId": "124",
-      "set": "me06",
-      "name": "Talonflame ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Ultra Rare",
-      "hp": 280,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/120"
     },
     "me06-121": {
       "id": "me06-121",
@@ -1801,7 +1876,56 @@
         "Lightning"
       ],
       "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/121"
+    },
+    "me06-122": {
+      "id": "me06-122",
+      "localId": "122",
+      "set": "me06",
+      "name": "Mega Golurk ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Ultra Rare",
+      "hp": 350,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/122"
+    },
+    "me06-123": {
+      "id": "me06-123",
+      "localId": "123",
+      "set": "me06",
+      "name": "Mega Malamar ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Ultra Rare",
+      "hp": 320,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/123"
+    },
+    "me06-124": {
+      "id": "me06-124",
+      "localId": "124",
+      "set": "me06",
+      "name": "Talonflame ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Ultra Rare",
+      "hp": 280,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 0,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/124"
     },
     "me06-125": {
       "id": "me06-125",
@@ -1811,7 +1935,8 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/125"
     },
     "me06-126": {
       "id": "me06-126",
@@ -1821,7 +1946,8 @@
       "category": "Trainer",
       "trainerType": "Item",
       "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/126"
     },
     "me06-127": {
       "id": "me06-127",
@@ -1831,7 +1957,8 @@
       "category": "Trainer",
       "trainerType": "Tool",
       "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/127"
     },
     "me06-128": {
       "id": "me06-128",
@@ -1841,7 +1968,8 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/128"
     },
     "me06-129": {
       "id": "me06-129",
@@ -1851,17 +1979,8 @@
       "category": "Trainer",
       "trainerType": "Item",
       "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-131": {
-      "id": "me06-131",
-      "localId": "131",
-      "set": "me06",
-      "name": "Zinnia's Trust",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/129"
     },
     "me06-130": {
       "id": "me06-130",
@@ -1871,7 +1990,19 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Ultra Rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/130"
+    },
+    "me06-131": {
+      "id": "me06-131",
+      "localId": "131",
+      "set": "me06",
+      "name": "Zinnia's Trust",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "rarity": "Ultra Rare",
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/131"
     },
     "me06-132": {
       "id": "me06-132",
@@ -1883,7 +2014,8 @@
       "types": [
         "Water"
       ],
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/132"
     },
     "me06-133": {
       "id": "me06-133",
@@ -1895,7 +2027,21 @@
       "types": [
         "Grass"
       ],
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/133"
+    },
+    "me06-134": {
+      "id": "me06-134",
+      "localId": "134",
+      "set": "me06",
+      "name": "Nitro Fire Energy",
+      "category": "Energy",
+      "rarity": "Ultra Rare",
+      "types": [
+        "Fire"
+      ],
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/134"
     },
     "me06-135": {
       "id": "me06-135",
@@ -1910,34 +2056,8 @@
         "Grass"
       ],
       "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-137": {
-      "id": "me06-137",
-      "localId": "137",
-      "set": "me06",
-      "name": "Mega Golurk ex",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Special illustration rare",
-      "hp": 350,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 3,
-      "updated": "2026-11-08T00:42:51+01:00"
-    },
-    "me06-134": {
-      "id": "me06-134",
-      "localId": "134",
-      "set": "me06",
-      "name": "Nitro Fire Energy",
-      "category": "Energy",
-      "rarity": "Ultra Rare",
-      "types": [
-        "Fire"
-      ],
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/135"
     },
     "me06-136": {
       "id": "me06-136",
@@ -1952,7 +2072,24 @@
         "Lightning"
       ],
       "retreat": 0,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/136"
+    },
+    "me06-137": {
+      "id": "me06-137",
+      "localId": "137",
+      "set": "me06",
+      "name": "Mega Golurk ex",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Special illustration rare",
+      "hp": 350,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/137"
     },
     "me06-138": {
       "id": "me06-138",
@@ -1967,7 +2104,8 @@
         "Colorless"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/138"
     },
     "me06-139": {
       "id": "me06-139",
@@ -1977,7 +2115,8 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Special illustration rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/139"
     },
     "me06-140": {
       "id": "me06-140",
@@ -1987,7 +2126,8 @@
       "category": "Trainer",
       "trainerType": "Supporter",
       "rarity": "Special illustration rare",
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/140"
     },
     "me06-141": {
       "id": "me06-141",
@@ -2002,7 +2142,8 @@
         "Colorless"
       ],
       "retreat": 2,
-      "updated": "2026-11-08T00:42:51+01:00"
+      "updated": "2026-11-08T00:42:51+01:00",
+      "image": "https://assets.tcgdex.net/en/me/me06/141"
     }
   }
 }

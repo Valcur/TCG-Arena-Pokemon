@@ -16,7 +16,7 @@
       "total": 16
     }
   },
-  "updatedAt": "2026-11-08T14:01:35.338Z",
+  "updatedAt": "2026-11-15T14:28:50.978Z",
   "cards": {
     "mee-001": {
       "id": "mee-001",
@@ -108,11 +108,11 @@
       "rarity": "Common",
       "updated": "2026-09-22T07:34:46Z"
     },
-    "mee-015": {
-      "id": "mee-015",
-      "localId": "015",
+    "mee-010": {
+      "id": "mee-010",
+      "localId": "010",
       "set": "mee",
-      "name": "Basic Darkness Energy",
+      "name": "Basic Fire Energy",
       "category": "Energy",
       "energyType": "Normal",
       "rarity": "Common",
@@ -138,11 +138,11 @@
       "rarity": "Common",
       "updated": "2026-09-22T07:34:46Z"
     },
-    "mee-010": {
-      "id": "mee-010",
-      "localId": "010",
+    "mee-013": {
+      "id": "mee-013",
+      "localId": "013",
       "set": "mee",
-      "name": "Basic Fire Energy",
+      "name": "Basic Psychic Energy",
       "category": "Energy",
       "energyType": "Normal",
       "rarity": "Common",
@@ -158,11 +158,11 @@
       "rarity": "Common",
       "updated": "2026-09-22T07:34:46Z"
     },
-    "mee-013": {
-      "id": "mee-013",
-      "localId": "013",
+    "mee-015": {
+      "id": "mee-015",
+      "localId": "015",
       "set": "mee",
-      "name": "Basic Psychic Energy",
+      "name": "Basic Darkness Energy",
       "category": "Energy",
       "energyType": "Normal",
       "rarity": "Common",

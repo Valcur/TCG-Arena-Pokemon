@@ -1,19 +1,19 @@
-# Mise à jour des cartes Pokémon — 2026-11-08 14:01 UTC
+# Mise à jour des cartes Pokémon — 2026-11-15 14:28 UTC
 
 | | |
 |---|---|
 | Sets dans l'API | 221 (dont 15 exclus : TCG Pocket…) |
-| Nouveaux sets | me06 |
-| Sets mis à jour (nombre de cartes changé) | det1, mee, mep, 30th |
+| Nouveaux sets | — |
+| Sets mis à jour (nombre de cartes changé) | — |
 | Sets incomplets re-vérifiés | wp, jumbo, sp, rc, tk-sm-l, mfb |
-| Sets re-vérifiés pour leurs images manquantes | 0 (images trouvées : 0) |
-| Cartes téléchargées ce run | 176 (échecs : 0) |
-| Cartes dans PokemonCards.json | 20577 (avant : 20574) |
+| Sets re-vérifiés pour leurs images manquantes | 4 (images trouvées : 141) |
+| Cartes téléchargées ce run | 0 (échecs : 0) |
+| Cartes dans PokemonCards.json | 20718 (avant : 20577) |
 | Cartes avec image Scrydex / pokemontcg.io (en attendant TCGdex) | 908 |
-| Cartes masquées (aucune image) | 855 |
-| Nouvelles cartes | 3 |
+| Cartes masquées (aucune image) | 714 |
+| Nouvelles cartes | 141 |
 | ❌ Erreurs | 0 |
-| ⚠️ Avertissements | 81 |
+| ⚠️ Avertissements | 77 |
 
 ## ✅ Vérification des anciennes cartes
 
@@ -29,10 +29,10 @@
 À coller dans l'objet `"en"` de translations.json (sets pré-remplis avec le nom TCGdex, raretés à compléter) :
 
 ```json
-        "RGB Rare": "",
+        "me06": "Delta Reign",
 ```
 
-## ⚠️ Avertissements (81)
+## ⚠️ Avertissements (77)
 
 ### Sets incomplets chez TCGdex (re-vérifiés à chaque run) — 6
 
@@ -86,7 +86,7 @@
 - `sve` — 16 carte(s) — Scarlet & Violet Energy
 - `svp` — 2 carte(s) — SVP Black Star Promos
 
-### Cartes masquées : aucune image (revérifiées chaque semaine) — 32
+### Cartes masquées : aucune image (revérifiées chaque semaine) — 31
 
 - `miscp` — 1 carte(s) — Miscellaneous Promos
 - `ecard2` — 4 carte(s) — Aquapolis
@@ -119,14 +119,7 @@
 - `mee` — 16 carte(s) — Mega Evolution Energy
 - `mep` — 112 carte(s) — MEP Black Star Promos
 - `30th-c` — 30 carte(s) — 30th Classic Collection
-- `me06` — 141 carte(s) — Delta Reign
 
-### Anciennes cartes revenues (image trouvée) — 3
+## ➕ Nouvelles cartes (141)
 
-- `30th-B` — 
-- `30th-G` — 
-- `30th-R` — 
-
-## ➕ Nouvelles cartes (3)
-
-`30th` 3
+`me06` 141
