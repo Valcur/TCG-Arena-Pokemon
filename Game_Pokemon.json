@@ -1,283 +1,341 @@
 {
-  "name": "Pokemon",
-  "menuBackgroundImage": "https://valcur.github.io/TCG-Arena-Pokemon/Images/1.jpg",
-  "defaultRessources": {
-    "backgrounds": [
-      "https://valcur.github.io/TCG-Arena-Pokemon/Images/1.jpg",
-      "https://valcur.github.io/TCG-Arena-Pokemon/Images/2.jpg",
-      "https://valcur.github.io/TCG-Arena-Pokemon/Images/3.jpg",
-      "https://valcur.github.io/TCG-Arena-Pokemon/Images/4.jpg",
-      "https://valcur.github.io/TCG-Arena-Pokemon/Images/5.jpg",
-      "https://valcur.github.io/TCG-Arena-Pokemon/Images/6.jpg"
+    "name": "Pokemon",
+    "menuBackgroundImage": "https://valcur.github.io/TCG-Arena-Pokemon/Images/1.jpg",
+    "scriptsUrls": [
+        "https://valcur.github.io/TCG-Arena-Pokemon/functions.jsx"
     ],
-    "decksUrl": "https://valcur.github.io/TCG-Arena-Pokemon/PokemonDecks.json"
-  },
-  "customHelp": "Click your deck and hold to drag and drop the top card to add it to your prizes.",
-  "cardRotation": 90,
-  "translationsUrl": "https://valcur.github.io/TCG-Arena-Pokemon/Translations.json",
-  "cards": {
-    "dataUrl": "https://valcur.github.io/TCG-Arena-Pokemon/PokemonCards.json",
-    "cardBack": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4f7705ec-8c49-4eed-a56e-c21f3985254c/dah43cy-a8e121cb-934a-40f6-97c7-fa2d77130dd5.png/v1/fill/w_1024,h_1420/pokemon_card_backside_in_high_resolution_by_atomicmonkeytcg_dah43cy-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQyMCIsInBhdGgiOiJcL2ZcLzRmNzcwNWVjLThjNDktNGVlZC1hNTZlLWMyMWYzOTg1MjU0Y1wvZGFoNDNjeS1hOGUxMjFjYi05MzRhLTQwZjYtOTdjNy1mYTJkNzcxMzBkZDUucG5nIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.9GzaYS7sd8RPY5FlHca09J9ZQZ9D9zI69Ru-BsbkLDA"
-  },
-  "deckBuilding": {
-    "mainFilters": [
-      "type",
-      "hp",
-      "Retreat cost"
-    ],
-    "formats": [
-      {
-        "title": "Classic",
-        "gameplay": "Classic",
-        "customCategories": []
-      }
-    ]
-  },
-  "gameplay": {
-    "Classic": {
-      "mulligan": {
-        "info": "If you have no Basic Pokemon in hand, you can draw a new hand. Your opponent draw a card for each extra time you drew a new hand compared to him.",
-        "startingHandSize": 7,
-        "mulliganCycle": {
-          "selectionRange": {
-            "min": 7
-          },
-          "steps": ["reveal", "toTop", "shuffle", "draw"]
-        }
-      },
-      "categoriesAlreadyOnBoard": [
-        "Runes",
-        "Battlefields",
-        "Legend",
-        "Chosen_Champion"
-      ],
-      "beforeGameStart": {
-        "initialBoardSetup": [
-          {
-            "drawFromTop": "deck",
-            "count": 3,
-            "destination": "Prize_1"
-          },
-          {
-            "drawFromTop": "deck",
-            "count": 3,
-            "destination": "Prize_2"
-          }
-        ]
-      },
-      "newTurn": {
-        "drawOnStart": false,
-        "sharedTurn": false,
-        "firstPlayerTokenName": "",
-        "drawPerTurn": 1
-      },
-      "defaultNotes": "",
-      "tokens": [],
-      "draggableTokens": [
-        {
-          "id": "Asleep",
-          "name": "Asleep token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Asleep.png"
-        },
-        {
-          "id": "Burned",
-          "name": "Burned token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Burned.png"
-        },
-        {
-          "id": "Fainted",
-          "name": "Fainted token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Fainted.png"
-        },
-        {
-          "id": "Frozen",
-          "name": "Frozen token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Frozen.png"
-        },
-        {
-          "id": "Paralysis",
-          "name": "Paralysis token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Paralysis.png"
-        },
-        {
-          "id": "Poisoned",
-          "name": "Poisoned token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Poisoned.png"
-        },
-        {
-          "id": "BadPoisoned",
-          "name": "Badly poisoned token",
-          "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/BadPoisoned.png"
-        }
-      ],
-      "countersStartingValues": [
-        0
-      ],
-      "hideFacedDownCards": true,
-      "sections": {
-        "customSections": [
-          "Bench",
-          "Active",
-          "Stadium",
-          "Prize_1",
-          "Prize_2"
+    "defaultRessources": {
+        "backgrounds": [
+            "https://valcur.github.io/TCG-Arena-Pokemon/Images/1.jpg",
+            "https://valcur.github.io/TCG-Arena-Pokemon/Images/2.jpg",
+            "https://valcur.github.io/TCG-Arena-Pokemon/Images/3.jpg",
+            "https://valcur.github.io/TCG-Arena-Pokemon/Images/4.jpg",
+            "https://valcur.github.io/TCG-Arena-Pokemon/Images/5.jpg",
+            "https://valcur.github.io/TCG-Arena-Pokemon/Images/6.jpg"
         ],
-        "layout": {
-          "direction": "row",
-          "isSymetricalForOpponents": true,
-          "content": [
+        "decksUrl": "https://valcur.github.io/TCG-Arena-Pokemon/PokemonDecks.json"
+    },
+    "customHelp": "Click your deck and hold to drag and drop the top card to add it to your prizes.",
+    "cardRotation": 90,
+    "translationsUrl": "https://valcur.github.io/TCG-Arena-Pokemon/Translations.json",
+    "cards": {
+        "dataUrl": "https://valcur.github.io/TCG-Arena-Pokemon/PokemonCards.json",
+        "cardBack": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4f7705ec-8c49-4eed-a56e-c21f3985254c/dah43cy-a8e121cb-934a-40f6-97c7-fa2d77130dd5.png/v1/fill/w_1024,h_1420/pokemon_card_backside_in_high_resolution_by_atomicmonkeytcg_dah43cy-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQyMCIsInBhdGgiOiJcL2ZcLzRmNzcwNWVjLThjNDktNGVlZC1hNTZlLWMyMWYzOTg1MjU0Y1wvZGFoNDNjeS1hOGUxMjFjYi05MzRhLTQwZjYtOTdjNy1mYTJkNzcxMzBkZDUucG5nIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.9GzaYS7sd8RPY5FlHca09J9ZQZ9D9zI69Ru-BsbkLDA"
+    },
+    "deckBuilding": {
+        "mainFilters": [
+            "type",
+            "hp",
+            "Retreat cost"
+        ],
+        "formats": [
             {
-              "direction": "column",
-              "style": false,
-              "content": [
-                {
-                  "direction": "row",
-                  "style": false,
-                  "content": [
+                "title": "Classic",
+                "gameplay": "Classic",
+                "customCategories": []
+            }
+        ]
+    },
+    "gameplay": {
+        "Classic": {
+            "mulligan": {
+                "info": "If you have no Basic Pokemon in hand, you can draw a new hand. Your opponent draw a card for each extra time you drew a new hand compared to him.",
+                "startingHandSize": 7,
+                "mulliganCycle": {
+                    "selectionRange": {
+                        "min": 7
+                    },
+                    "steps": ["reveal", "toTop", "shuffle", "draw"]
+                }
+            },
+            "beforeGameStart": {
+                "initialBoardSetup": [
                     {
-                      "section": "Stadium",
-                      "style": {
-                        "width": "15vh"
-                      }
+                        "drawFromTop": "deck",
+                        "count": 3,
+                        "destination": "Prize_1"
                     },
                     {
-                      "section": "Active",
-                      "style": {
-                        "marginRight": "20vh",
-                        "marginLeft": "5vh"
-                      }
+                        "drawFromTop": "deck",
+                        "count": 3,
+                        "destination": "Prize_2"
                     }
-                  ],
-                  "isSymetricalForOpponents": true
-                },
-                {
-                  "section": "Bench",
-                  "style": {
-                    "marginTop": "0.35rem"
-                  }
-                }
-              ],
-              "isSymetricalForOpponents": false
+                ]
             },
-            {
-              "direction": "column",
-              "style": {
-                "width": "22vh",
-                "justifyContent": "start"
-              },
-              "content": [
+            "newTurn": {
+                "drawOnStart": false,
+                "sharedTurn": false,
+                "firstPlayerTokenName": "",
+                "drawPerTurn": 1
+            },
+            "defaultNotes": "",
+            "tokens": [],
+            "draggableTokens": [
                 {
-                  "section": "Prize_1",
-                  "style": false
+                    "id": "Asleep",
+                    "name": "Asleep token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Asleep.png"
                 },
                 {
-                  "section": "Prize_2",
-                  "style": false
+                    "id": "Burned",
+                    "name": "Burned token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Burned.png"
+                },
+                {
+                    "id": "Fainted",
+                    "name": "Fainted token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Fainted.png"
+                },
+                {
+                    "id": "Frozen",
+                    "name": "Frozen token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Frozen.png"
+                },
+                {
+                    "id": "Paralysis",
+                    "name": "Paralysis token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Paralysis.png"
+                },
+                {
+                    "id": "Poisoned",
+                    "name": "Poisoned token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/Poisoned.png"
+                },
+                {
+                    "id": "BadPoisoned",
+                    "name": "Badly poisoned token",
+                    "image": "https://valcur.github.io/TCG-Arena-Pokemon/Images/Tokens/BadPoisoned.png"
                 }
-              ],
-              "isSymetricalForOpponents": false
+            ],
+            "countersStartingValues": [
+                0
+            ],
+            "hideFacedDownCards": true,
+            "sections": {
+                "layout": {
+                    "direction": "row",
+                    "isSymetricalForOpponents": true,
+                    "content": [
+                        {
+                            "direction": "column",
+                            "style": false,
+                            "content": [
+                                {
+                                    "direction": "row",
+                                    "style": false,
+                                    "content": [
+                                        {
+                                            "section": "Stadium",
+                                            "style": {
+                                                "width": "15vh"
+                                            }
+                                        },
+                                        {
+                                            "section": "Active",
+                                            "style": {
+                                                "marginRight": "20vh",
+                                                "marginLeft": "5vh"
+                                            }
+                                        }
+                                    ],
+                                    "isSymetricalForOpponents": true
+                                },
+                                {
+                                    "section": "Bench",
+                                    "style": {
+                                        "marginTop": "0.35rem"
+                                    }
+                                }
+                            ],
+                            "isSymetricalForOpponents": false
+                        },
+                        {
+                            "direction": "column",
+                            "style": {
+                                "width": "22vh",
+                                "justifyContent": "start"
+                            },
+                            "content": [
+                                {
+                                    "section": "Prize_1",
+                                    "style": {
+                                        "marginTop": "-1.25vh"
+                                    }
+                                },
+                                {
+                                    "section": "Prize_2",
+                                    "style": {
+                                        "marginTop": "-0.5vh"
+                                    }
+                                },
+                                {
+                                    "direction": "row",
+                                    "isSymetricalForOpponents": true,
+                                    "style": {
+                                        "alignItems": "center",
+                                        "marginTop": "-0.5vh"
+                                    },
+                                    "content": [
+                                        {
+                                            "section": "EvolveFrom",
+                                            "style": {
+                                                "width": "8.9vh"
+                                            }
+                                        },
+                                        {
+                                            "section": "Manager"
+                                        },
+                                        {
+                                            "section": "EvolveTo",
+                                            "style": {
+                                                "width": "8.9vh"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "isSymetricalForOpponents": false
+                        }
+                    ]
+                },
+                "categoriesAlreadyOnBoard": [],
+                "autoPlayFromHand": {
+                    "Trainer - Stadium": "Stadium",
+                    "Trainer - Supporter": "Stack",
+                    "Trainer - Item": "Stack",
+                    "Trainer": "Stack",
+                    "Pokemon": "Bench",
+                    "Energy": "GROUP",
+                    "Energy - Special": "GROUP",
+                    "Trainer - Pokemon tool": "GROUP"
+                },
+                "autoPlayFromStack": {
+                    "Trainer - Stadium": "Stadium",
+                    "Trainer - Supporter": "Discard",
+                    "Trainer - Item": "Discard",
+                    "Trainer": "Discard",
+                    "Pokemon": "Bench",
+                    "Energy": "GROUP",
+                    "Energy - Special": "GROUP",
+                    "Trainer - Pokemon tool": "GROUP"
+                },
+                "sectionsDict": {
+                    "Bench": {
+                        "title": "Bench",
+                        "isHidden": "no",
+                        "height": "SMALL",
+                        "alignment": "CENTER",
+                        "opponentAlignment": false,
+                        "noAutoPayTo": true,
+                        "isHorizontalAllowed": false,
+                        "displayedTitle": "",
+                        "enterTapped": false,
+                        "isGroupForbidden": false,
+                        "keepTappedNewTurn": true,
+                        "showHiddenCardInHistory": false,
+                        "noQuickActions": true
+                    },
+                    "Prize_1": {
+                        "title": "Prize_1",
+                        "isHidden": "yes",
+                        "height": "SMALL",
+                        "alignment": "END",
+                        "opponentAlignment": false,
+                        "noAutoPayTo": false,
+                        "isHorizontalAllowed": true,
+                        "displayedTitle": "Prize 1-3",
+                        "noQuickActions": true,
+                        "enterTapped": false,
+                        "isGroupForbidden": true,
+                        "keepTappedNewTurn": true,
+                        "showHiddenCardInHistory": false
+                    },
+                    "Prize_2": {
+                        "title": "Prize_2",
+                        "isHidden": "yes",
+                        "height": "SMALL",
+                        "alignment": "END",
+                        "opponentAlignment": false,
+                        "noAutoPayTo": false,
+                        "isHorizontalAllowed": true,
+                        "displayedTitle": "Prize 4-6",
+                        "noQuickActions": true,
+                        "enterTapped": false,
+                        "isGroupForbidden": true,
+                        "keepTappedNewTurn": true,
+                        "showHiddenCardInHistory": false
+                    },
+                    "Active": {
+                        "title": "Active",
+                        "isHidden": "no",
+                        "height": "MEDIUM",
+                        "alignment": "CENTER",
+                        "opponentAlignment": false,
+                        "noAutoPayTo": false,
+                        "isHorizontalAllowed": true,
+                        "displayedTitle": "",
+                        "noQuickActions": false,
+                        "enterTapped": false,
+                        "isGroupForbidden": false,
+                        "keepTappedNewTurn": true,
+                        "showHiddenCardInHistory": false
+                    },
+                    "Stadium": {
+                        "title": "Stadium",
+                        "isHidden": "no",
+                        "height": "SMALL",
+                        "alignment": "CENTER",
+                        "opponentAlignment": false,
+                        "noAutoPayTo": false,
+                        "isHorizontalAllowed": true,
+                        "displayedTitle": "",
+                        "noQuickActions": true,
+                        "enterTapped": false,
+                        "isGroupForbidden": false,
+                        "keepTappedNewTurn": true,
+                        "showHiddenCardInHistory": false
+                    },
+                    "EvolveFrom": {
+                        "isHidden": "no",
+                        "height": "11",
+                        "alignment": "NONE",
+                        "displayedTitle": "Base",
+                        "noQuickActions": true,
+                        "cardActionShortcut": {
+                            "action": "NONE"
+                        },
+                        "events": {
+                            "onCardsEnter": "await checkEvole()"
+                        }
+                    },
+                    "EvolveTo": {
+                        "isHidden": "no",
+                        "height": "11",
+                        "alignment": "NONE",
+                        "displayedTitle": "Evolution",
+                        "noQuickActions": true,
+                        "cardActionShortcut": {
+                            "action": "NONE"
+                        },
+                        "events": {
+                            "onCardsEnter": "await checkEvole()"
+                        }
+                    },
+                    "Manager": {
+                        "type": "custom",
+                        "defaultValue": {
+
+                        },
+                        "blueprint": {
+                            "type": "h1",
+                            "props": {
+                                "className": "text-align-center opacity-75"
+                            },
+                            "children": "→"
+                        }
+                    }
+                }
             }
-          ]
-        },
-        "categoriesAlreadyOnBoard": [],
-        "autoPlayFromHand": {
-          "Trainer - Stadium": "Stadium",
-          "Trainer - Supporter": "Stack",
-          "Trainer - Item": "Stack",
-          "Trainer": "Stack",
-          "Pokemon": "Bench",
-          "Energy": "GROUP",
-          "Energy - Special": "GROUP",
-          "Trainer - Pokemon tool": "GROUP"
-        },
-        "autoPlayFromStack": {
-          "Trainer - Stadium": "Stadium",
-          "Trainer - Supporter": "Discard",
-          "Trainer - Item": "Discard",
-          "Trainer": "Discard",
-          "Pokemon": "Bench",
-          "Energy": "GROUP",
-          "Energy - Special": "GROUP",
-          "Trainer - Pokemon tool": "GROUP"
-        },
-        "sectionsDict": {
-          "Bench": {
-            "title": "Bench",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": "true",
-            "isHorizontalAllowed": false,
-            "displayedTitle": "",
-            "enterTapped": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false,
-            "noQuickActions": true
-          },
-          "Prize_1": {
-            "title": "Prize_1",
-            "isHidden": "yes",
-            "height": "SMALL",
-            "alignment": "END",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "Prize 1-3",
-            "noQuickActions": true,
-            "enterTapped": false,
-            "isGroupForbidden": true,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Prize_2": {
-            "title": "Prize_2",
-            "isHidden": "yes",
-            "height": "SMALL",
-            "alignment": "END",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "Prize 4-6",
-            "noQuickActions": true,
-            "enterTapped": false,
-            "isGroupForbidden": true,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Active": {
-            "title": "Active",
-            "isHidden": "no",
-            "height": "MEDIUM",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          },
-          "Stadium": {
-            "title": "Stadium",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
-            "noQuickActions": true,
-            "enterTapped": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": true,
-            "showHiddenCardInHistory": false
-          }
         }
-      }
     }
-  }
 }
