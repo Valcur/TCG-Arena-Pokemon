@@ -1,4 +1,4 @@
-# Mise à jour des cartes Pokémon — 2026-11-15 14:28 UTC
+# Mise à jour des cartes Pokémon — 2026-11-22 15:00 UTC
 
 | | |
 |---|---|
@@ -6,31 +6,23 @@
 | Nouveaux sets | — |
 | Sets mis à jour (nombre de cartes changé) | — |
 | Sets incomplets re-vérifiés | wp, jumbo, sp, rc, tk-sm-l, mfb |
-| Sets re-vérifiés pour leurs images manquantes | 4 (images trouvées : 141) |
+| Sets re-vérifiés pour leurs images manquantes | 3 (images trouvées : 0) |
 | Cartes téléchargées ce run | 0 (échecs : 0) |
-| Cartes dans PokemonCards.json | 20718 (avant : 20577) |
+| Cartes dans PokemonCards.json | 20718 (avant : 20718) |
 | Cartes avec image Scrydex / pokemontcg.io (en attendant TCGdex) | 908 |
 | Cartes masquées (aucune image) | 714 |
-| Nouvelles cartes | 141 |
+| Nouvelles cartes | 0 |
 | ❌ Erreurs | 0 |
 | ⚠️ Avertissements | 77 |
 
 ## ✅ Vérification des anciennes cartes
 
-- Anciennes entrées (cartes, alias, cartes en attente) : **26547**
-- Présentes avec le même ID : **20577**
+- Anciennes entrées (cartes, alias, cartes en attente) : **26688**
+- Présentes avec le même ID : **20718**
 - Redirigées par alias vers la carte TCGdex : **5970** (dont 0 nouveaux approximatifs, listés plus bas)
 - Masquées en attente d'image TCGdex (reviendront automatiquement) : **0**
 - Introuvables chez TCGdex (retentées à chaque run) : **0**
 - Perdues : **0**
-
-## 🌐 Nouveaux codes à traduire (1)
-
-À coller dans l'objet `"en"` de translations.json (sets pré-remplis avec le nom TCGdex, raretés à compléter) :
-
-```json
-        "me06": "Delta Reign",
-```
 
 ## ⚠️ Avertissements (77)
 
@@ -119,7 +111,3 @@
 - `mee` — 16 carte(s) — Mega Evolution Energy
 - `mep` — 112 carte(s) — MEP Black Star Promos
 - `30th-c` — 30 carte(s) — 30th Classic Collection
-
-## ➕ Nouvelles cartes (141)
-
-`me06` 141
