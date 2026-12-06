@@ -9,14 +9,14 @@
     "code": "MEP",
     "cardCount": {
       "firstEd": 0,
-      "holo": 148,
+      "holo": 157,
       "normal": 1,
       "official": 0,
       "reverse": 0,
-      "total": 112
+      "total": 119
     }
   },
-  "updatedAt": "2026-11-29T15:58:25.296Z",
+  "updatedAt": "2026-12-06T16:05:34.400Z",
   "cards": {
     "mep-001": {
       "id": "mep-001",
@@ -1682,6 +1682,111 @@
       ],
       "retreat": 1,
       "updated": "2026-08-04T19:51:08+01:00"
+    },
+    "mep-111": {
+      "id": "mep-111",
+      "localId": "111",
+      "set": "mep",
+      "name": "Masquerain",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Promo",
+      "hp": 110,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-19T15:02:33Z"
+    },
+    "mep-117": {
+      "id": "mep-117",
+      "localId": "117",
+      "set": "mep",
+      "name": "Kyogre",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Promo",
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-19T15:02:33Z"
+    },
+    "mep-113": {
+      "id": "mep-113",
+      "localId": "113",
+      "set": "mep",
+      "name": "Enamorus",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Promo",
+      "hp": 120,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-19T15:02:33Z"
+    },
+    "mep-114": {
+      "id": "mep-114",
+      "localId": "114",
+      "set": "mep",
+      "name": "Kommo-o",
+      "category": "Pokemon",
+      "stage": "Stage2",
+      "rarity": "Promo",
+      "hp": 160,
+      "types": [
+        "Dragon"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-19T15:02:33Z"
+    },
+    "mep-115": {
+      "id": "mep-115",
+      "localId": "115",
+      "set": "mep",
+      "name": "Spritzee",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Promo",
+      "hp": 70,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-19T15:02:33Z"
+    },
+    "mep-116": {
+      "id": "mep-116",
+      "localId": "116",
+      "set": "mep",
+      "name": "Seel",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Promo",
+      "hp": 80,
+      "types": [
+        "Water"
+      ],
+      "retreat": 2,
+      "updated": "2026-11-19T15:02:33Z"
+    },
+    "mep-112": {
+      "id": "mep-112",
+      "localId": "112",
+      "set": "mep",
+      "name": "Magmortar",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Promo",
+      "hp": 140,
+      "types": [
+        "Fire"
+      ],
+      "retreat": 3,
+      "updated": "2026-11-19T15:02:33Z"
     }
   }
 }

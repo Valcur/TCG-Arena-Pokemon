@@ -13,11 +13,26 @@
       "normal": 1,
       "official": 214,
       "reverse": 1,
-      "total": 234
+      "total": 235
     }
   },
-  "updatedAt": "2026-10-21T16:25:45.531Z",
+  "updatedAt": "2026-12-06T16:05:34.030Z",
   "cards": {
+    "sm10-1": {
+      "id": "sm10-1",
+      "localId": "1",
+      "set": "sm10",
+      "name": "Pheromosa & Buzzwole GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 260,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/1",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-2": {
       "id": "sm10-2",
       "localId": "2",
@@ -32,53 +47,6 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/2",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-6": {
-      "id": "sm10-6",
-      "localId": "6",
-      "set": "sm10",
-      "name": "Oddish",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/6",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-4": {
-      "id": "sm10-4",
-      "localId": "4",
-      "set": "sm10",
-      "name": "Butterfree",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 130,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/4",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-1": {
-      "id": "sm10-1",
-      "localId": "1",
-      "set": "sm10",
-      "name": "Pheromosa & Buzzwole GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 260,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/1",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-3": {
@@ -97,20 +65,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/3",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-9": {
-      "id": "sm10-9",
-      "localId": "9",
+    "sm10-4": {
+      "id": "sm10-4",
+      "localId": "4",
       "set": "sm10",
-      "name": "Venonat",
+      "name": "Butterfree",
       "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 130,
       "types": [
         "Grass"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/9",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/4",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-5": {
@@ -129,11 +97,11 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/5",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-10": {
-      "id": "sm10-10",
-      "localId": "10",
+    "sm10-6": {
+      "id": "sm10-6",
+      "localId": "6",
       "set": "sm10",
-      "name": "Venonat",
+      "name": "Oddish",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Common",
@@ -142,23 +110,7 @@
         "Grass"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/10",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-8": {
-      "id": "sm10-8",
-      "localId": "8",
-      "set": "sm10",
-      "name": "Vileplume",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 140,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/8",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/6",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-7": {
@@ -177,19 +129,52 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/7",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-12": {
-      "id": "sm10-12",
-      "localId": "12",
+    "sm10-8": {
+      "id": "sm10-8",
+      "localId": "8",
       "set": "sm10",
-      "name": "Venomoth GX",
+      "name": "Vileplume",
       "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 200,
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 140,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/8",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-9": {
+      "id": "sm10-9",
+      "localId": "9",
+      "set": "sm10",
+      "name": "Venonat",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
       "types": [
         "Grass"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/12",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/9",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-10": {
+      "id": "sm10-10",
+      "localId": "10",
+      "set": "sm10",
+      "name": "Venonat",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/10",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-11": {
@@ -208,52 +193,19 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/11",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-16": {
-      "id": "sm10-16",
-      "localId": "16",
+    "sm10-12": {
+      "id": "sm10-12",
+      "localId": "12",
       "set": "sm10",
-      "name": "Tangela",
+      "name": "Venomoth GX",
       "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 80,
+      "rarity": "Ultra Rare",
+      "hp": 200,
       "types": [
         "Grass"
       ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/16",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-15": {
-      "id": "sm10-15",
-      "localId": "15",
-      "set": "sm10",
-      "name": "Victreebel",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 140,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/15",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-14": {
-      "id": "sm10-14",
-      "localId": "14",
-      "set": "sm10",
-      "name": "Weepinbell",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Uncommon",
-      "hp": 80,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/14",
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/12",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-13": {
@@ -272,6 +224,54 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/13",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-14": {
+      "id": "sm10-14",
+      "localId": "14",
+      "set": "sm10",
+      "name": "Weepinbell",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Uncommon",
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/14",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-15": {
+      "id": "sm10-15",
+      "localId": "15",
+      "set": "sm10",
+      "name": "Victreebel",
+      "category": "Pokemon",
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 140,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/15",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-16": {
+      "id": "sm10-16",
+      "localId": "16",
+      "set": "sm10",
+      "name": "Tangela",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 80,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/16",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-17": {
       "id": "sm10-17",
       "localId": "17",
@@ -286,6 +286,22 @@
       ],
       "retreat": 3,
       "image": "https://assets.tcgdex.net/en/sm/sm10/17",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-18": {
+      "id": "sm10-18",
+      "localId": "18",
+      "set": "sm10",
+      "name": "Grubbin",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/18",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-19": {
@@ -304,6 +320,21 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/19",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-20": {
+      "id": "sm10-20",
+      "localId": "20",
+      "set": "sm10",
+      "name": "Reshiram & Charizard GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 270,
+      "types": [
+        "Fire"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/20",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-21": {
       "id": "sm10-21",
       "localId": "21",
@@ -320,20 +351,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/21",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-18": {
-      "id": "sm10-18",
-      "localId": "18",
+    "sm10-22": {
+      "id": "sm10-22",
+      "localId": "22",
       "set": "sm10",
-      "name": "Grubbin",
+      "name": "Arcanine",
       "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
+      "stage": "Stage1",
+      "rarity": "Rare",
+      "hp": 140,
       "types": [
-        "Grass"
+        "Fire"
       ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/18",
+      "retreat": 4,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/22",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-23": {
@@ -368,35 +399,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/24",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-20": {
-      "id": "sm10-20",
-      "localId": "20",
+    "sm10-25": {
+      "id": "sm10-25",
+      "localId": "25",
       "set": "sm10",
-      "name": "Reshiram & Charizard GX",
+      "name": "Volcanion",
       "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 270,
-      "types": [
-        "Fire"
-      ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/20",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-22": {
-      "id": "sm10-22",
-      "localId": "22",
-      "set": "sm10",
-      "name": "Arcanine",
-      "category": "Pokemon",
-      "stage": "Stage1",
+      "stage": "Basic",
       "rarity": "Rare",
-      "hp": 140,
+      "hp": 120,
       "types": [
         "Fire"
       ],
-      "retreat": 4,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/22",
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/25",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-26": {
@@ -415,36 +431,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/26",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-25": {
-      "id": "sm10-25",
-      "localId": "25",
+    "sm10-27": {
+      "id": "sm10-27",
+      "localId": "27",
       "set": "sm10",
-      "name": "Volcanion",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Rare",
-      "hp": 120,
-      "types": [
-        "Fire"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/25",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-30": {
-      "id": "sm10-30",
-      "localId": "30",
-      "set": "sm10",
-      "name": "Salandit",
+      "name": "Litten",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Common",
-      "hp": 70,
+      "hp": 60,
       "types": [
         "Fire"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/30",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/27",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-28": {
@@ -479,20 +479,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/29",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-27": {
-      "id": "sm10-27",
-      "localId": "27",
+    "sm10-30": {
+      "id": "sm10-30",
+      "localId": "30",
       "set": "sm10",
-      "name": "Litten",
+      "name": "Salandit",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Common",
-      "hp": 60,
+      "hp": 70,
       "types": [
         "Fire"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/27",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/30",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-31": {
@@ -509,6 +509,22 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/31",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-32": {
+      "id": "sm10-32",
+      "localId": "32",
+      "set": "sm10",
+      "name": "Blacephalon",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Rare",
+      "hp": 120,
+      "types": [
+        "Fire"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/32",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-33": {
@@ -543,38 +559,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/34",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-32": {
-      "id": "sm10-32",
-      "localId": "32",
-      "set": "sm10",
-      "name": "Blacephalon",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Rare",
-      "hp": 120,
-      "types": [
-        "Fire"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/32",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-39": {
-      "id": "sm10-39",
-      "localId": "39",
-      "set": "sm10",
-      "name": "Poliwrath",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 150,
-      "types": [
-        "Water"
-      ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/39",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-35": {
       "id": "sm10-35",
       "localId": "35",
@@ -604,38 +588,6 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/36",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-40": {
-      "id": "sm10-40",
-      "localId": "40",
-      "set": "sm10",
-      "name": "Tentacool",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
-      "types": [
-        "Water"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/40",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-42": {
-      "id": "sm10-42",
-      "localId": "42",
-      "set": "sm10",
-      "name": "Slowpoke",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 70,
-      "types": [
-        "Water"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/42",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-37": {
@@ -670,6 +622,38 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/38",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-39": {
+      "id": "sm10-39",
+      "localId": "39",
+      "set": "sm10",
+      "name": "Poliwrath",
+      "category": "Pokemon",
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/39",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-40": {
+      "id": "sm10-40",
+      "localId": "40",
+      "set": "sm10",
+      "name": "Tentacool",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Water"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/40",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-41": {
       "id": "sm10-41",
       "localId": "41",
@@ -684,6 +668,22 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/41",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-42": {
+      "id": "sm10-42",
+      "localId": "42",
+      "set": "sm10",
+      "name": "Slowpoke",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 70,
+      "types": [
+        "Water"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/42",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-43": {
@@ -734,20 +734,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/45",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-48": {
-      "id": "sm10-48",
-      "localId": "48",
+    "sm10-46": {
+      "id": "sm10-46",
+      "localId": "46",
       "set": "sm10",
-      "name": "Goldeen",
+      "name": "Krabby",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Common",
-      "hp": 60,
+      "hp": 70,
       "types": [
         "Water"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/48",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/46",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-47": {
@@ -766,75 +766,11 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/47",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-46": {
-      "id": "sm10-46",
-      "localId": "46",
+    "sm10-48": {
+      "id": "sm10-48",
+      "localId": "48",
       "set": "sm10",
-      "name": "Krabby",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 70,
-      "types": [
-        "Water"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/46",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-50": {
-      "id": "sm10-50",
-      "localId": "50",
-      "set": "sm10",
-      "name": "Kyurem",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Rare",
-      "hp": 130,
-      "types": [
-        "Water"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/50",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-52": {
-      "id": "sm10-52",
-      "localId": "52",
-      "set": "sm10",
-      "name": "Frogadier",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Uncommon",
-      "hp": 80,
-      "types": [
-        "Water"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/52",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-54": {
-      "id": "sm10-54",
-      "localId": "54",
-      "set": "sm10",
-      "name": "Pikachu",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 70,
-      "types": [
-        "Lightning"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/54",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-51": {
-      "id": "sm10-51",
-      "localId": "51",
-      "set": "sm10",
-      "name": "Froakie",
+      "name": "Goldeen",
       "category": "Pokemon",
       "stage": "Basic",
       "rarity": "Common",
@@ -843,23 +779,7 @@
         "Water"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/51",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-55": {
-      "id": "sm10-55",
-      "localId": "55",
-      "set": "sm10",
-      "name": "Raichu",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Rare",
-      "hp": 120,
-      "types": [
-        "Lightning"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/55",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/48",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-49": {
@@ -878,19 +798,52 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/49",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-57": {
-      "id": "sm10-57",
-      "localId": "57",
+    "sm10-50": {
+      "id": "sm10-50",
+      "localId": "50",
       "set": "sm10",
-      "name": "Dedenne GX",
+      "name": "Kyurem",
       "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 160,
+      "stage": "Basic",
+      "rarity": "Rare",
+      "hp": 130,
       "types": [
-        "Lightning"
+        "Water"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/50",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-51": {
+      "id": "sm10-51",
+      "localId": "51",
+      "set": "sm10",
+      "name": "Froakie",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Water"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/57",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/51",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-52": {
+      "id": "sm10-52",
+      "localId": "52",
+      "set": "sm10",
+      "name": "Frogadier",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Uncommon",
+      "hp": 80,
+      "types": [
+        "Water"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/52",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-53": {
@@ -909,20 +862,36 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/53",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-58": {
-      "id": "sm10-58",
-      "localId": "58",
+    "sm10-54": {
+      "id": "sm10-54",
+      "localId": "54",
       "set": "sm10",
-      "name": "Charjabug",
+      "name": "Pikachu",
       "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Uncommon",
-      "hp": 80,
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 70,
       "types": [
         "Lightning"
       ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/58",
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/54",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-55": {
+      "id": "sm10-55",
+      "localId": "55",
+      "set": "sm10",
+      "name": "Raichu",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Rare",
+      "hp": 120,
+      "types": [
+        "Lightning"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/55",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-56": {
@@ -940,6 +909,37 @@
       "retreat": 3,
       "image": "https://assets.tcgdex.net/en/sm/sm10/56",
       "updated": "2026-09-06T11:00:03+01:00"
+    },
+    "sm10-57": {
+      "id": "sm10-57",
+      "localId": "57",
+      "set": "sm10",
+      "name": "Dedenne GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 160,
+      "types": [
+        "Lightning"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/57",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-58": {
+      "id": "sm10-58",
+      "localId": "58",
+      "set": "sm10",
+      "name": "Charjabug",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Uncommon",
+      "hp": 80,
+      "types": [
+        "Lightning"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/58",
+      "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-59": {
       "id": "sm10-59",
@@ -1004,20 +1004,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/62",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-65": {
-      "id": "sm10-65",
-      "localId": "65",
+    "sm10-63": {
+      "id": "sm10-63",
+      "localId": "63",
       "set": "sm10",
-      "name": "Golbat",
+      "name": "Arbok",
       "category": "Pokemon",
       "stage": "Stage1",
-      "rarity": "Uncommon",
-      "hp": 80,
+      "rarity": "Rare",
+      "hp": 120,
       "types": [
         "Psychic"
       ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/65",
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/63",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-64": {
@@ -1036,36 +1036,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/64",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-63": {
-      "id": "sm10-63",
-      "localId": "63",
+    "sm10-65": {
+      "id": "sm10-65",
+      "localId": "65",
       "set": "sm10",
-      "name": "Arbok",
+      "name": "Golbat",
       "category": "Pokemon",
       "stage": "Stage1",
-      "rarity": "Rare",
-      "hp": 120,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/63",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-67": {
-      "id": "sm10-67",
-      "localId": "67",
-      "set": "sm10",
-      "name": "Gastly",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 40,
+      "rarity": "Uncommon",
+      "hp": 80,
       "types": [
         "Psychic"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/67",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/65",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-66": {
@@ -1084,6 +1068,22 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/66",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-67": {
+      "id": "sm10-67",
+      "localId": "67",
+      "set": "sm10",
+      "name": "Gastly",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 40,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/67",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-68": {
       "id": "sm10-68",
       "localId": "68",
@@ -1098,6 +1098,22 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/68",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-69": {
+      "id": "sm10-69",
+      "localId": "69",
+      "set": "sm10",
+      "name": "Haunter",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Uncommon",
+      "hp": 70,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/69",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-70": {
@@ -1130,22 +1146,6 @@
       ],
       "retreat": 2,
       "image": "https://assets.tcgdex.net/en/sm/sm10/71",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-69": {
-      "id": "sm10-69",
-      "localId": "69",
-      "set": "sm10",
-      "name": "Haunter",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Uncommon",
-      "hp": 70,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/69",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-72": {
@@ -1260,22 +1260,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/78",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-80": {
-      "id": "sm10-80",
-      "localId": "80",
-      "set": "sm10",
-      "name": "Meowstic",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Rare",
-      "hp": 90,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/80",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-79": {
       "id": "sm10-79",
       "localId": "79",
@@ -1292,6 +1276,22 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/79",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-80": {
+      "id": "sm10-80",
+      "localId": "80",
+      "set": "sm10",
+      "name": "Meowstic",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Rare",
+      "hp": 90,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/80",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-81": {
       "id": "sm10-81",
       "localId": "81",
@@ -1306,6 +1306,21 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/81",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-82": {
+      "id": "sm10-82",
+      "localId": "82",
+      "set": "sm10",
+      "name": "Marshadow & Machamp GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 270,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/82",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-83": {
@@ -1484,22 +1499,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/93",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-95": {
-      "id": "sm10-95",
-      "localId": "95",
-      "set": "sm10",
-      "name": "Rhyperior",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 170,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 4,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/95",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-94": {
       "id": "sm10-94",
       "localId": "94",
@@ -1514,6 +1513,22 @@
       ],
       "retreat": 4,
       "image": "https://assets.tcgdex.net/en/sm/sm10/94",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-95": {
+      "id": "sm10-95",
+      "localId": "95",
+      "set": "sm10",
+      "name": "Rhyperior",
+      "category": "Pokemon",
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 170,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 4,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/95",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-96": {
@@ -1564,22 +1579,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/98",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-100": {
-      "id": "sm10-100",
-      "localId": "100",
-      "set": "sm10",
-      "name": "Tyrogue",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Uncommon",
-      "hp": 60,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 0,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/100",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-99": {
       "id": "sm10-99",
       "localId": "99",
@@ -1596,19 +1595,36 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/99",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-82": {
-      "id": "sm10-82",
-      "localId": "82",
+    "sm10-100": {
+      "id": "sm10-100",
+      "localId": "100",
       "set": "sm10",
-      "name": "Marshadow & Machamp GX",
+      "name": "Tyrogue",
       "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 270,
+      "stage": "Basic",
+      "rarity": "Uncommon",
+      "hp": 60,
       "types": [
         "Fighting"
       ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/82",
+      "retreat": 0,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/100",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-101": {
+      "id": "sm10-101",
+      "localId": "101",
+      "set": "sm10",
+      "name": "Hitmontop",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Uncommon",
+      "hp": 90,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/101",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-102": {
@@ -1643,6 +1659,22 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/103",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-104": {
+      "id": "sm10-104",
+      "localId": "104",
+      "set": "sm10",
+      "name": "Crabrawler",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 80,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/104",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-105": {
       "id": "sm10-105",
       "localId": "105",
@@ -1673,22 +1705,6 @@
       ],
       "retreat": 4,
       "image": "https://assets.tcgdex.net/en/sm/sm10/106",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-104": {
-      "id": "sm10-104",
-      "localId": "104",
-      "set": "sm10",
-      "name": "Crabrawler",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 80,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/104",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-107": {
@@ -1722,20 +1738,19 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/108",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-101": {
-      "id": "sm10-101",
-      "localId": "101",
+    "sm10-109": {
+      "id": "sm10-109",
+      "localId": "109",
       "set": "sm10",
-      "name": "Hitmontop",
+      "name": "Honchkrow GX",
       "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Uncommon",
-      "hp": 90,
+      "rarity": "Ultra Rare",
+      "hp": 210,
       "types": [
-        "Fighting"
+        "Darkness"
       ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/101",
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/109",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-110": {
@@ -1752,6 +1767,22 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/110",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-111": {
+      "id": "sm10-111",
+      "localId": "111",
+      "set": "sm10",
+      "name": "Sharpedo",
+      "category": "Pokemon",
+      "stage": "Stage1",
+      "rarity": "Rare",
+      "hp": 110,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/111",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-112": {
@@ -1802,22 +1833,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/114",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-116": {
-      "id": "sm10-116",
-      "localId": "116",
-      "set": "sm10",
-      "name": "Krookodile",
-      "category": "Pokemon",
-      "stage": "Stage2",
-      "rarity": "Rare",
-      "hp": 150,
-      "types": [
-        "Darkness"
-      ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/116",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-115": {
       "id": "sm10-115",
       "localId": "115",
@@ -1832,6 +1847,22 @@
       ],
       "retreat": 2,
       "image": "https://assets.tcgdex.net/en/sm/sm10/115",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-116": {
+      "id": "sm10-116",
+      "localId": "116",
+      "set": "sm10",
+      "name": "Krookodile",
+      "category": "Pokemon",
+      "stage": "Stage2",
+      "rarity": "Rare",
+      "hp": 150,
+      "types": [
+        "Darkness"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/116",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-117": {
@@ -1866,21 +1897,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/118",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-120": {
-      "id": "sm10-120",
-      "localId": "120",
-      "set": "sm10",
-      "name": "Lucario & Melmetal GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 260,
-      "types": [
-        "Metal"
-      ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/120",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-119": {
       "id": "sm10-119",
       "localId": "119",
@@ -1895,6 +1911,21 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/119",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-120": {
+      "id": "sm10-120",
+      "localId": "120",
+      "set": "sm10",
+      "name": "Lucario & Melmetal GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 260,
+      "types": [
+        "Metal"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/120",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-121": {
@@ -1993,22 +2024,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/126",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-128": {
-      "id": "sm10-128",
-      "localId": "128",
-      "set": "sm10",
-      "name": "Meltan",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 70,
-      "types": [
-        "Metal"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/128",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-127": {
       "id": "sm10-127",
       "localId": "127",
@@ -2023,6 +2038,22 @@
       ],
       "retreat": 2,
       "image": "https://assets.tcgdex.net/en/sm/sm10/127",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-128": {
+      "id": "sm10-128",
+      "localId": "128",
+      "set": "sm10",
+      "name": "Meltan",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 70,
+      "types": [
+        "Metal"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/128",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-129": {
@@ -2120,22 +2151,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/134",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-136": {
-      "id": "sm10-136",
-      "localId": "136",
-      "set": "sm10",
-      "name": "Togepi",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 50,
-      "types": [
-        "Fairy"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/136",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-135": {
       "id": "sm10-135",
       "localId": "135",
@@ -2151,6 +2166,22 @@
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/135",
       "updated": "2026-09-06T11:00:03+01:00"
+    },
+    "sm10-136": {
+      "id": "sm10-136",
+      "localId": "136",
+      "set": "sm10",
+      "name": "Togepi",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 50,
+      "types": [
+        "Fairy"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/136",
+      "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-137": {
       "id": "sm10-137",
@@ -2279,6 +2310,22 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/144",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-145": {
+      "id": "sm10-145",
+      "localId": "145",
+      "set": "sm10",
+      "name": "Spearow",
+      "category": "Pokemon",
+      "stage": "Basic",
+      "rarity": "Common",
+      "hp": 60,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 1,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/145",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-146": {
       "id": "sm10-146",
       "localId": "146",
@@ -2311,22 +2358,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/147",
       "updated": "2026-09-06T11:00:03+01:00"
     },
-    "sm10-145": {
-      "id": "sm10-145",
-      "localId": "145",
-      "set": "sm10",
-      "name": "Spearow",
-      "category": "Pokemon",
-      "stage": "Basic",
-      "rarity": "Common",
-      "hp": 60,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/145",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-148": {
       "id": "sm10-148",
       "localId": "148",
@@ -2343,6 +2374,21 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/148",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-149": {
+      "id": "sm10-149",
+      "localId": "149",
+      "set": "sm10",
+      "name": "Persian GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 200,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/149",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-150": {
       "id": "sm10-150",
       "localId": "150",
@@ -2357,21 +2403,6 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/150",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-149": {
-      "id": "sm10-149",
-      "localId": "149",
-      "set": "sm10",
-      "name": "Persian GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 200,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/149",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-151": {
@@ -2550,21 +2581,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/161",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-163": {
-      "id": "sm10-163",
-      "localId": "163",
-      "set": "sm10",
-      "name": "Celesteela GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 200,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 4,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/163",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-162": {
       "id": "sm10-162",
       "localId": "162",
@@ -2579,6 +2595,21 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/162",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-163": {
+      "id": "sm10-163",
+      "localId": "163",
+      "set": "sm10",
+      "name": "Celesteela GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 200,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 4,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/163",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-164": {
@@ -2603,17 +2634,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/165",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-167": {
-      "id": "sm10-167",
-      "localId": "167",
-      "set": "sm10",
-      "name": "Dusk Stone",
-      "category": "Trainer",
-      "trainerType": "Item",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/167",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-166": {
       "id": "sm10-166",
       "localId": "166",
@@ -2623,6 +2643,17 @@
       "trainerType": "Item",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/sm/sm10/166",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-167": {
+      "id": "sm10-167",
+      "localId": "167",
+      "set": "sm10",
+      "name": "Dusk Stone",
+      "category": "Trainer",
+      "trainerType": "Item",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/167",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-168": {
@@ -2691,17 +2722,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/173",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-175": {
-      "id": "sm10-175",
-      "localId": "175",
-      "set": "sm10",
-      "name": "Green’s Exploration",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/175",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-174": {
       "id": "sm10-174",
       "localId": "174",
@@ -2711,6 +2731,17 @@
       "trainerType": "Supporter",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/sm/sm10/174",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-175": {
+      "id": "sm10-175",
+      "localId": "175",
+      "set": "sm10",
+      "name": "Green’s Exploration",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/175",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-176": {
@@ -2735,17 +2766,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/177",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-179": {
-      "id": "sm10-179",
-      "localId": "179",
-      "set": "sm10",
-      "name": "Martial Arts Dojo",
-      "category": "Trainer",
-      "trainerType": "Stadium",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/179",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-178": {
       "id": "sm10-178",
       "localId": "178",
@@ -2755,6 +2775,17 @@
       "trainerType": "Supporter",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/sm/sm10/178",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-179": {
+      "id": "sm10-179",
+      "localId": "179",
+      "set": "sm10",
+      "name": "Martial Arts Dojo",
+      "category": "Trainer",
+      "trainerType": "Stadium",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/179",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-180": {
@@ -2779,17 +2810,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/181",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-183": {
-      "id": "sm10-183",
-      "localId": "183",
-      "set": "sm10",
-      "name": "Power Plant",
-      "category": "Trainer",
-      "trainerType": "Stadium",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/183",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-182": {
       "id": "sm10-182",
       "localId": "182",
@@ -2799,6 +2819,17 @@
       "trainerType": "Item",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/sm/sm10/182",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-183": {
+      "id": "sm10-183",
+      "localId": "183",
+      "set": "sm10",
+      "name": "Power Plant",
+      "category": "Trainer",
+      "trainerType": "Stadium",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/183",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-184": {
@@ -2823,17 +2854,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/185",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-187": {
-      "id": "sm10-187",
-      "localId": "187",
-      "set": "sm10",
-      "name": "Surprise Box",
-      "category": "Trainer",
-      "trainerType": "Item",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/187",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-186": {
       "id": "sm10-186",
       "localId": "186",
@@ -2843,6 +2863,17 @@
       "trainerType": "Tool",
       "rarity": "Uncommon",
       "image": "https://assets.tcgdex.net/en/sm/sm10/186",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-187": {
+      "id": "sm10-187",
+      "localId": "187",
+      "set": "sm10",
+      "name": "Surprise Box",
+      "category": "Trainer",
+      "trainerType": "Item",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/187",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-188": {
@@ -2867,19 +2898,15 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/189",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-192": {
-      "id": "sm10-192",
-      "localId": "192",
+    "sm10-190": {
+      "id": "sm10-190",
+      "localId": "190",
       "set": "sm10",
-      "name": "Pheromosa & Buzzwole GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 260,
-      "types": [
-        "Grass"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/192",
+      "name": "Triple Acceleration Energy",
+      "category": "Energy",
+      "energyType": "Special",
+      "rarity": "Uncommon",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/190",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-191": {
@@ -2897,15 +2924,19 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/191",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-190": {
-      "id": "sm10-190",
-      "localId": "190",
+    "sm10-192": {
+      "id": "sm10-192",
+      "localId": "192",
       "set": "sm10",
-      "name": "Triple Acceleration Energy",
-      "category": "Energy",
-      "energyType": "Special",
-      "rarity": "Uncommon",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/190",
+      "name": "Pheromosa & Buzzwole GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 260,
+      "types": [
+        "Grass"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/192",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-193": {
@@ -2938,21 +2969,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/194",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-196": {
-      "id": "sm10-196",
-      "localId": "196",
-      "set": "sm10",
-      "name": "Muk & Alolan Muk GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 270,
-      "types": [
-        "Psychic"
-      ],
-      "retreat": 4,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/196",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-195": {
       "id": "sm10-195",
       "localId": "195",
@@ -2968,6 +2984,21 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/195",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-196": {
+      "id": "sm10-196",
+      "localId": "196",
+      "set": "sm10",
+      "name": "Muk & Alolan Muk GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 270,
+      "types": [
+        "Psychic"
+      ],
+      "retreat": 4,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/196",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-197": {
       "id": "sm10-197",
       "localId": "197",
@@ -2981,6 +3012,21 @@
       ],
       "retreat": 4,
       "image": "https://assets.tcgdex.net/en/sm/sm10/197",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-198": {
+      "id": "sm10-198",
+      "localId": "198",
+      "set": "sm10",
+      "name": "Marshadow & Machamp GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 270,
+      "types": [
+        "Fighting"
+      ],
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/198",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-199": {
@@ -3013,21 +3059,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/200",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-198": {
-      "id": "sm10-198",
-      "localId": "198",
-      "set": "sm10",
-      "name": "Marshadow & Machamp GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 270,
-      "types": [
-        "Fighting"
-      ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/198",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
     "sm10-201": {
       "id": "sm10-201",
       "localId": "201",
@@ -3058,19 +3089,19 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/202",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-205": {
-      "id": "sm10-205",
-      "localId": "205",
+    "sm10-203": {
+      "id": "sm10-203",
+      "localId": "203",
       "set": "sm10",
-      "name": "Gardevoir & Sylveon GX",
+      "name": "Lucario & Melmetal GX",
       "category": "Pokemon",
       "rarity": "Ultra Rare",
       "hp": 260,
       "types": [
-        "Fairy"
+        "Metal"
       ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/205",
+      "retreat": 3,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/203",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-204": {
@@ -3088,19 +3119,19 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/204",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-203": {
-      "id": "sm10-203",
-      "localId": "203",
+    "sm10-205": {
+      "id": "sm10-205",
+      "localId": "205",
       "set": "sm10",
-      "name": "Lucario & Melmetal GX",
+      "name": "Gardevoir & Sylveon GX",
       "category": "Pokemon",
       "rarity": "Ultra Rare",
       "hp": 260,
       "types": [
-        "Metal"
+        "Fairy"
       ],
-      "retreat": 3,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/203",
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/205",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-206": {
@@ -3116,6 +3147,21 @@
       ],
       "retreat": 1,
       "image": "https://assets.tcgdex.net/en/sm/sm10/206",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-207": {
+      "id": "sm10-207",
+      "localId": "207",
+      "set": "sm10",
+      "name": "Persian GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 200,
+      "types": [
+        "Colorless"
+      ],
+      "retreat": 2,
+      "image": "https://assets.tcgdex.net/en/sm/sm10/207",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-208": {
@@ -3144,19 +3190,15 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/209",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-207": {
-      "id": "sm10-207",
-      "localId": "207",
+    "sm10-210": {
+      "id": "sm10-210",
+      "localId": "210",
       "set": "sm10",
-      "name": "Persian GX",
-      "category": "Pokemon",
+      "name": "Janine",
+      "category": "Trainer",
+      "trainerType": "Supporter",
       "rarity": "Ultra Rare",
-      "hp": 200,
-      "types": [
-        "Colorless"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/207",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/210",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-211": {
@@ -3168,17 +3210,6 @@
       "trainerType": "Supporter",
       "rarity": "Ultra Rare",
       "image": "https://assets.tcgdex.net/en/sm/sm10/211",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-210": {
-      "id": "sm10-210",
-      "localId": "210",
-      "set": "sm10",
-      "name": "Janine",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Ultra Rare",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/210",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-212": {
@@ -3203,6 +3234,17 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/213",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-214": {
+      "id": "sm10-214",
+      "localId": "214",
+      "set": "sm10",
+      "name": "Welder",
+      "category": "Trainer",
+      "trainerType": "Supporter",
+      "rarity": "Ultra Rare",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/214",
+      "updated": "2026-08-20T08:34:11+01:00"
+    },
     "sm10-215": {
       "id": "sm10-215",
       "localId": "215",
@@ -3216,17 +3258,6 @@
       ],
       "retreat": 2,
       "image": "https://assets.tcgdex.net/en/sm/sm10/215",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-214": {
-      "id": "sm10-214",
-      "localId": "214",
-      "set": "sm10",
-      "name": "Welder",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Ultra Rare",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/214",
       "updated": "2026-08-20T08:34:11+01:00"
     },
     "sm10-216": {
@@ -3459,17 +3490,6 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/231",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-233": {
-      "id": "sm10-233",
-      "localId": "233",
-      "set": "sm10",
-      "name": "Pokégear 3.0",
-      "category": "Trainer",
-      "trainerType": "Item",
-      "rarity": "Secret Rare",
-      "image": "https://assets.tcgdex.net/en/sm/sm10/233",
-      "updated": "2026-03-17T23:24:59Z"
-    },
     "sm10-232": {
       "id": "sm10-232",
       "localId": "232",
@@ -3480,6 +3500,17 @@
       "rarity": "Secret Rare",
       "image": "https://assets.tcgdex.net/en/sm/sm10/232",
       "updated": "2026-08-20T08:34:11+01:00"
+    },
+    "sm10-233": {
+      "id": "sm10-233",
+      "localId": "233",
+      "set": "sm10",
+      "name": "Pokégear 3.0",
+      "category": "Trainer",
+      "trainerType": "Item",
+      "rarity": "Secret Rare",
+      "image": "https://assets.tcgdex.net/en/sm/sm10/233",
+      "updated": "2026-03-17T23:24:59Z"
     },
     "sm10-234": {
       "id": "sm10-234",
@@ -3492,36 +3523,19 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/234",
       "updated": "2026-08-20T08:34:11+01:00"
     },
-    "sm10-109": {
-      "id": "sm10-109",
-      "localId": "109",
+    "sm10-195a": {
+      "id": "sm10-195a",
+      "localId": "195a",
       "set": "sm10",
-      "name": "Honchkrow GX",
+      "name": "Dedenne GX",
       "category": "Pokemon",
       "rarity": "Ultra Rare",
-      "hp": 210,
+      "hp": 160,
       "types": [
-        "Darkness"
-      ],
-      "retreat": 2,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/109",
-      "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-111": {
-      "id": "sm10-111",
-      "localId": "111",
-      "set": "sm10",
-      "name": "Sharpedo",
-      "category": "Pokemon",
-      "stage": "Stage1",
-      "rarity": "Rare",
-      "hp": 110,
-      "types": [
-        "Darkness"
+        "Lightning"
       ],
       "retreat": 1,
-      "image": "https://assets.tcgdex.net/en/sm/sm10/111",
-      "updated": "2026-08-20T08:34:11+01:00"
+      "updated": "2026-11-13T12:16:35Z"
     }
   }
 }

@@ -338,9 +338,8 @@
       "name": "Detective Pikachu",
       "serie": "sm",
       "releaseDate": "2019-03-29",
-      "total": 19,
-      "cards": 19,
-      "noImage": 1
+      "total": 18,
+      "cards": 18
     },
     "dp1": {
       "name": "Diamond & Pearl",
@@ -690,9 +689,9 @@
       "name": "MEP Black Star Promos",
       "serie": "me",
       "releaseDate": "2025-09-26",
-      "total": 112,
-      "cards": 112,
-      "noImage": 112
+      "total": 119,
+      "cards": 119,
+      "noImage": 119
     },
     "mfb": {
       "name": "My First Battle",
@@ -867,8 +866,9 @@
       "name": "Unbroken Bonds",
       "serie": "sm",
       "releaseDate": "2019-05-03",
-      "total": 234,
-      "cards": 234
+      "total": 235,
+      "cards": 235,
+      "noImage": 1
     },
     "sm11": {
       "name": "Unified Minds",
@@ -1523,5 +1523,5 @@
       "cards": 216
     }
   },
-  "updatedAt": "2026-11-29T15:58:25.297Z"
+  "updatedAt": "2026-12-06T16:05:34.401Z"
 }

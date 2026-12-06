@@ -13,10 +13,10 @@
       "normal": 0,
       "official": 18,
       "reverse": 0,
-      "total": 19
+      "total": 18
     }
   },
-  "updatedAt": "2026-11-29T15:58:25.074Z",
+  "updatedAt": "2026-12-06T16:05:33.791Z",
   "cards": {
     "det1-1": {
       "id": "det1-1",
@@ -305,16 +305,6 @@
       "retreat": 4,
       "image": "https://assets.tcgdex.net/en/sm/det1/18",
       "updated": "2026-08-14T19:34:28+01:00"
-    },
-    "det1-25": {
-      "id": "det1-25",
-      "localId": "25",
-      "set": "det1",
-      "name": "Lt. Yoshida",
-      "category": "Trainer",
-      "trainerType": "Supporter",
-      "rarity": "Promo",
-      "updated": "2026-09-29T10:24:02+01:00"
     }
   }
 }
