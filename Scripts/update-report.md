@@ -1,30 +1,30 @@
-# Mise à jour des cartes Pokémon — 2026-12-06 16:05 UTC
+# Mise à jour des cartes Pokémon — 2026-12-13 22:30 UTC
 
 | | |
 |---|---|
 | Sets dans l'API | 221 (dont 15 exclus : TCG Pocket…) |
 | Nouveaux sets | — |
-| Sets mis à jour (nombre de cartes changé) | det1, sm10, mep |
+| Sets mis à jour (nombre de cartes changé) | — |
 | Sets incomplets re-vérifiés | wp, jumbo, sp, rc, tk-sm-l, mfb |
-| Sets re-vérifiés pour leurs images manquantes | 1 (images trouvées : 0) |
-| Cartes téléchargées ce run | 8 (échecs : 0) |
+| Sets re-vérifiés pour leurs images manquantes | 3 (images trouvées : 0) |
+| Cartes téléchargées ce run | 0 (échecs : 0) |
 | Cartes dans PokemonCards.json | 20718 (avant : 20718) |
 | Cartes avec image Scrydex / pokemontcg.io (en attendant TCGdex) | 908 |
 | Cartes masquées (aucune image) | 721 |
 | Nouvelles cartes | 0 |
 | ❌ Erreurs | 0 |
-| ⚠️ Avertissements | 78 |
+| ⚠️ Avertissements | 77 |
 
 ## ✅ Vérification des anciennes cartes
 
-- Anciennes entrées (cartes, alias, cartes en attente) : **26688**
+- Anciennes entrées (cartes, alias, cartes en attente) : **26687**
 - Présentes avec le même ID : **20718**
 - Redirigées par alias vers la carte TCGdex : **5969** (dont 0 nouveaux approximatifs, listés plus bas)
 - Masquées en attente d'image TCGdex (reviendront automatiquement) : **0**
 - Introuvables chez TCGdex (retentées à chaque run) : **0**
-- Perdues : **1**
+- Perdues : **0**
 
-## ⚠️ Avertissements (78)
+## ⚠️ Avertissements (77)
 
 ### Sets incomplets chez TCGdex (re-vérifiés à chaque run) — 6
 
@@ -34,10 +34,6 @@
 - `rc` — 0/25 cartes
 - `tk-sm-l` — 18/30 cartes
 - `mfb` — 34/48 cartes
-
-### Cartes retirées d'un set par TCGdex — 1
-
-- `det1` — det1-25
 
 ### Pas d'image chez TCGdex : ancienne image Scrydex / pokemontcg.io utilisée en attendant — 40
 

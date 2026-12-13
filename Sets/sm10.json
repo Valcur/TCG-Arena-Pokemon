@@ -16,7 +16,7 @@
       "total": 235
     }
   },
-  "updatedAt": "2026-12-06T16:05:34.030Z",
+  "updatedAt": "2026-12-13T22:30:25.283Z",
   "cards": {
     "sm10-1": {
       "id": "sm10-1",
@@ -2984,6 +2984,20 @@
       "image": "https://assets.tcgdex.net/en/sm/sm10/195",
       "updated": "2026-08-20T08:34:11+01:00"
     },
+    "sm10-195a": {
+      "id": "sm10-195a",
+      "localId": "195a",
+      "set": "sm10",
+      "name": "Dedenne GX",
+      "category": "Pokemon",
+      "rarity": "Ultra Rare",
+      "hp": 160,
+      "types": [
+        "Lightning"
+      ],
+      "retreat": 1,
+      "updated": "2026-11-13T12:16:35Z"
+    },
     "sm10-196": {
       "id": "sm10-196",
       "localId": "196",
@@ -3522,20 +3536,6 @@
       "rarity": "Secret Rare",
       "image": "https://assets.tcgdex.net/en/sm/sm10/234",
       "updated": "2026-08-20T08:34:11+01:00"
-    },
-    "sm10-195a": {
-      "id": "sm10-195a",
-      "localId": "195a",
-      "set": "sm10",
-      "name": "Dedenne GX",
-      "category": "Pokemon",
-      "rarity": "Ultra Rare",
-      "hp": 160,
-      "types": [
-        "Lightning"
-      ],
-      "retreat": 1,
-      "updated": "2026-11-13T12:16:35Z"
     }
   }
 }
