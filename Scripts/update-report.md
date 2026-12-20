@@ -1,4 +1,4 @@
-# Mise à jour des cartes Pokémon — 2026-12-13 22:30 UTC
+# Mise à jour des cartes Pokémon — 2026-12-20 12:59 UTC
 
 | | |
 |---|---|
